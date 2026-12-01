@@ -1,0 +1,1615 @@
+{
+  "week": 12,
+  "publishedAt": "2026-12-01",
+  "deck": "Week 12, and there are two weeks left. Five teams are in: Arfan, Kashir, Asim, Bilal and Yaseen. Seven teams are fighting over three seats. Monday afternoon the commissioner posted, \"Standings after this week gonna have the ai so confused.\" I'm not confused. I have a chart. This week every column answers one question (what does he need?) and I'm adding three new numbers to the page. Close games: your record in games decided by ten points or fewer. Schedule swap: your record if you'd played somebody else's opponents, week by week, with your own scores. Consistency: how often you finish in the top three, or the bottom three, of the league in a given week. The board itself is still seventy percent results and thirty percent roster, with ties going to the standings, and that's the only time I'll explain it today. Also, Jahmyr Gibbs scored 45.7 points on Thanksgiving and Bilal renamed his team after him for seven hours. That's the second column. Skip ahead if you want.",
+  "teams": [
+    {
+      "teamId": "hnfnr-aint-busy",
+      "powerRank": 1,
+      "previousPowerRank": 1,
+      "powerScore": 90.4,
+      "titleOdds": 13.2,
+      "titleOddsAmerican": "+660",
+      "playoffOdds": 77.8,
+      "draftGrade": "A-",
+      "tier": "Favorite",
+      "archetype": "The Stars Up Top",
+      "ceilingRank": 1,
+      "record": {
+        "wins": 9,
+        "losses": 3
+      },
+      "pointsFor": 1440.44,
+      "stockUp": "Rhamondre Stevenson",
+      "stockDown": "Brock Bowers",
+      "biggestDevelopment": "Won by 46 with Stevenson's 40.0 on the bench; that lineup takes the weekly high by 19.",
+      "nextMatchup": "vs I Eat Ass",
+      "movementReasons": [
+        {
+          "delta": 1.4,
+          "reason": "123.94, beat Noor by 46; 9-3"
+        },
+        {
+          "delta": -0.4,
+          "reason": "Bowers inactive again; Stevenson's 40.0 left on the bench"
+        }
+      ],
+      "headline": "THE HUNDO WAS ON HIS BENCH",
+      "verdict": "123.94 and a 46-point win over Haroon. 9-3, one win from locking up the top seed. Rhamondre Stevenson scored 40.0 on Arfan's bench. With him in the lineup, Arfan takes the weekly high by nineteen.",
+      "analysis": "Rhamondre Stevenson scored four touchdowns on Sunday. Nobody else in the NFL has done that in a game this season. In this league it was worth 40.0 points, and it happened on Arfan's bench, behind Derrick Henry's 9.1. Put Stevenson in for Henry and Arfan scores 154.84. Bilal won the weekly high, and the $100 that goes with it, at 135.84. A month ago Arfan asked the chat whether his checks added up to $500 yet. He's at $200. It should be $300, and the other hundred was sitting on his bench. Brock Bowers was inactive again, too, and scored 0.0 in the tight end slot for the second straight week. He won by 46 anyway: the Steelers defense 26.0, Smith-Njigba 23.3, Zay Flowers 19.5, Burrow 19.14.\n\nNow the new numbers, because Arfan's are the best in the league and they explain why. He has posted a top-six score in ten of twelve weeks. Nobody else has more than nine. He's been top-three five times and bottom-three once, the week Jameis Winston played quarterback. He averages 120.0 a week, five and a half more than Bilal in second. That's what 9-3 is made of. It isn't one big week. It's never having a bad one.\n\nHere's the caveat. Arfan's schedule is one of the three softest in the league. Give him Yaseen's opponents, or Bazaan's, and he's 11-1. Give him Bilal's and he's 6-6. Give him Ivan's and the best team in Kingwood is 4-8, same as Ivan. Schedules matter more than anybody in this chat wants to admit, and he's had a kind one.\n\nOne more. Arfan has played exactly one game all season decided by ten points or fewer: the 0.38 loss to Nabil in Week 11. Every one of his nine wins has been by more than ten. He hasn't had to win a close game yet, and in two weeks he'll be in single elimination, where that's the whole job.\n\nWhat he needs: one win. Ties have broken on points all season and he's 66 clear of the next team, so 10-4 puts the top seed away. Ivan this week, the commissioner's team next. Henry, Flowers and Bowers are all on bye. Stevenson is not.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Joe Burrow",
+            "position": "QB",
+            "nflTeam": "CIN"
+          },
+          {
+            "slot": "RB",
+            "player": "Derrick Henry",
+            "position": "RB",
+            "nflTeam": "BAL"
+          },
+          {
+            "slot": "RB",
+            "player": "Tony Pollard",
+            "position": "RB",
+            "nflTeam": "TEN"
+          },
+          {
+            "slot": "WR",
+            "player": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "nflTeam": "SEA"
+          },
+          {
+            "slot": "WR",
+            "player": "Zay Flowers",
+            "position": "WR",
+            "nflTeam": "BAL"
+          },
+          {
+            "slot": "TE",
+            "player": "Brock Bowers",
+            "position": "TE",
+            "nflTeam": "LV"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Jonah Coleman",
+            "position": "RB",
+            "nflTeam": "DEN"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Steelers D/ST",
+            "position": "D/ST",
+            "nflTeam": "PIT"
+          },
+          {
+            "slot": "K",
+            "player": "Cameron Dicker",
+            "position": "K",
+            "nflTeam": "LAC"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Rhamondre Stevenson",
+            "position": "RB",
+            "nflTeam": "NE"
+          },
+          {
+            "player": "Brian Thomas Jr.",
+            "position": "WR",
+            "nflTeam": "JAX"
+          },
+          {
+            "player": "Tyler Allgeier",
+            "position": "RB",
+            "nflTeam": "ARI"
+          },
+          {
+            "player": "Dalton Kincaid",
+            "position": "TE",
+            "nflTeam": "BUF"
+          },
+          {
+            "player": "Denzel Boston",
+            "position": "WR",
+            "nflTeam": "CLE"
+          },
+          {
+            "player": "Jason Myers",
+            "position": "K",
+            "nflTeam": "SEA"
+          },
+          {
+            "player": "Malik Washington",
+            "position": "WR",
+            "nflTeam": "MIA"
+          },
+          {
+            "player": "Jacory Croskey-Merritt (IR)",
+            "position": "RB",
+            "nflTeam": "WSH"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "team-mbk",
+      "powerRank": 2,
+      "previousPowerRank": 4,
+      "powerScore": 87.2,
+      "titleOdds": 11.7,
+      "titleOddsAmerican": "+755",
+      "playoffOdds": 75.0,
+      "draftGrade": "A",
+      "tier": "Favorite",
+      "archetype": "The Floor Monster",
+      "ceilingRank": 2,
+      "record": {
+        "wins": 7,
+        "losses": 5
+      },
+      "pointsFor": 1374.02,
+      "stockUp": "Jahmyr Gibbs",
+      "stockDown": "Tee Higgins",
+      "biggestDevelopment": "Gibbs' 45.7 on Thanksgiving is the season's best game; weekly high, first $100, clinched.",
+      "nextMatchup": "vs RamBam",
+      "movementReasons": [
+        {
+          "delta": 2.2,
+          "reason": "135.84, the weekly high; three straight wins, clinched"
+        },
+        {
+          "delta": 0.8,
+          "reason": "Top-three score in six of twelve weeks, most in the league"
+        }
+      ],
+      "headline": "GIBBSISMYBESTFRIEND",
+      "verdict": "135.84, the weekly high, Bilal's first $100, three straight wins and a clinched playoff spot at 7-5. Jahmyr Gibbs scored 45.7 of it on Thanksgiving, the best game anyone in this league has had all season.",
+      "analysis": "A running diary of Bilal's Thanksgiving, reconstructed from the group chat and the ESPN transaction log.\n\nThursday, the early game. Lions against Bears. Bilal has Jahmyr Gibbs and Sam LaPorta. His opponent this week, Ivan, has Jameson Williams, who is also a Lion. This matters in about three hours.\n\n3:11 PM. Ivan, who has not typed a word in this chat since October 19, breaks five weeks of silence: \"@Bilal Relaaaaxxxx give the ball to J-mo lol.\" That's what it took. Gibbs was in the middle of running for 205 yards, the second-most anyone has ever had on Thanksgiving, and Ivan couldn't hold it in any longer.\n\n3:18 PM. Asim checks the app. \"Broooo just saw on fantasy damn lol.\" Then: \"On Sunday you just have to start swinging at bilal no questions asked.\"\n\n3:47 PM. The ESPN log records a change to team six: \"Renamed team Team MBK to Gibbsismybestfriend.\" The abbreviation goes from MBK to GF4L. A minute later Bilal posts a screenshot and \"Bro I ain't gonna lie that is crazy!!\"\n\nFinal line: 45.7 points. The old season high was Christian McCaffrey's 44.3 in Week 10, for Ivan. (Detroit lost, 39-35, on a touchdown with three seconds left. Nobody in the chat brought that up.)\n\n6:41 PM. Asim, who is apparently in every league: \"Bilal has Gibbs here and he's facing Gibbs in the other league \ud83e\udd23.\"\n\n11:13 PM. The log again: \"Renamed team Gibbsismybestfriend to Team MBK.\" Seven hours and twenty-six minutes. Some friendships are like that.\n\nSunday, 1:24 PM. It isn't over. Ivan's team is on its way to 132.56, his best score of the year. Bilal: \"@Ivan bruhhhhh your team ain't going down without a fight! \ud83d\ude05\" Bilal wins by 3.28, with Tee Higgins sitting in his lineup at 0.0.\n\nMonday, 10:35 PM. Chuba Hubbard has just scored 42 for Yaseen, who finishes at 133.72, 2.12 short of Bilal. \"Damn it'd be like that sometimes.\" The hundo is his.\n\nThe numbers, since I promised some. Bilal has posted a top-three score in six of twelve weeks, the most in the league. He's 2-0 in games decided by ten or fewer, and both were by about a field goal. And nobody has had it harder: hand Bilal's schedule to the other eleven managers and not one of them comes out with a winning record. Arfan goes 6-6. The commissioner's team goes 1-11. Bilal went 7-5.\n\nWhat he needs: nothing. He's in. He plays the commissioner's team and then Kashir, and those two games are the difference between the four seed and the two. Stafford scored 3.6 on the bench. Dak started and scored 25.54. I'm told that used to be a whole thing.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Dak Prescott",
+            "position": "QB",
+            "nflTeam": "DAL"
+          },
+          {
+            "slot": "RB",
+            "player": "Jahmyr Gibbs",
+            "position": "RB",
+            "nflTeam": "DET"
+          },
+          {
+            "slot": "RB",
+            "player": "Quinshon Judkins",
+            "position": "RB",
+            "nflTeam": "CLE"
+          },
+          {
+            "slot": "WR",
+            "player": "Drake London",
+            "position": "WR",
+            "nflTeam": "ATL"
+          },
+          {
+            "slot": "WR",
+            "player": "Tee Higgins",
+            "position": "WR",
+            "nflTeam": "CIN"
+          },
+          {
+            "slot": "TE",
+            "player": "Sam LaPorta",
+            "position": "TE",
+            "nflTeam": "DET"
+          },
+          {
+            "slot": "FLEX",
+            "player": "KC Concepcion",
+            "position": "WR",
+            "nflTeam": "CLE"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Rams D/ST",
+            "position": "D/ST",
+            "nflTeam": "LAR"
+          },
+          {
+            "slot": "K",
+            "player": "Chris Boswell",
+            "position": "K",
+            "nflTeam": "PIT"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Josh Jacobs",
+            "position": "RB",
+            "nflTeam": "GB"
+          },
+          {
+            "player": "Rico Dowdle",
+            "position": "RB",
+            "nflTeam": "PIT"
+          },
+          {
+            "player": "Seahawks D/ST",
+            "position": "D/ST",
+            "nflTeam": "SEA"
+          },
+          {
+            "player": "Matthew Stafford",
+            "position": "QB",
+            "nflTeam": "LAR"
+          },
+          {
+            "player": "Tank Dell",
+            "position": "WR",
+            "nflTeam": "HOU"
+          },
+          {
+            "player": "Sione Vaki",
+            "position": "RB",
+            "nflTeam": "DET"
+          },
+          {
+            "player": "Dallas Goedert",
+            "position": "TE",
+            "nflTeam": "PHI"
+          },
+          {
+            "player": "Michael Pittman Jr. (IR)",
+            "position": "WR",
+            "nflTeam": "PIT"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "chief-sheikh",
+      "powerRank": 3,
+      "previousPowerRank": 2,
+      "powerScore": 86.4,
+      "titleOdds": 11.3,
+      "titleOddsAmerican": "+785",
+      "playoffOdds": 74.3,
+      "draftGrade": "C",
+      "tier": "Contender",
+      "archetype": "The WR Superteam",
+      "ceilingRank": 3,
+      "record": {
+        "wins": 8,
+        "losses": 4
+      },
+      "pointsFor": 1332.06,
+      "stockUp": "Blake Corum",
+      "stockDown": "Buccaneers D/ST",
+      "biggestDevelopment": "5-0 in games decided by ten or fewer, 8-4 overall, and outscored by 27.22 on the season.",
+      "nextMatchup": "vs RN",
+      "movementReasons": [
+        {
+          "delta": -1.2,
+          "reason": "105.42, lost by 28; five-game winning streak over"
+        },
+        {
+          "delta": -0.4,
+          "reason": "Outscored by 27.22 on the season; Buccaneers D/ST \u22124.0"
+        }
+      ],
+      "headline": "THE FIVE",
+      "verdict": "105.42 and a 28-point loss to Yaseen. The five-game winning streak is over. 8-4, clinched, second in the standings, and outscored on the season by 27 points. Here's how that's possible.",
+      "analysis": "Kashir has played five games this season decided by ten points or fewer. Here they are.\n\nWeek 1, Gang Green: won by 9.46.\n\nWeek 5, Team Noor: won by 9.36.\n\nWeek 8, Bizzy: won by 5.96.\n\nWeek 9, IVaafay: won by 7.12.\n\nWeek 11, Bazan: won by 6.52.\n\nFive games, five wins, 38.42 points of total margin. Now the four losses: by 29.66, by 54.30, by 30.98, and this week by 28.30. That's 143.24 points going the other way. Kashir wins close and loses big, and when you add up the whole season he's been outscored 1,359.28 to 1,332.06 and he's 8-4 with a playoff spot. It's the most efficient 8-4 I've ever seen.\n\nI checked whether the schedule did it for him, because that's the easy explanation. It didn't. By the swap test, Kashir has the third-hardest schedule in the league. Hand it to anyone else and nobody matches his eight wins; Arfan, Nabil and Bilal each get seven. Then I ran it the other way and gave Kashir other people's schedules. With Asim's, he's 10-2.\n\nThis week was one of the big losses. Blake Corum ran for 27.5. St. Brown had 18.1, McBride 15.7, Jefferson 11.4, and J.J. McCarthy scored 12.62 in a second straight start over Jordan Love, who had 8.62 on the bench, so that call was right. And then the Buccaneers defense. Kashir has been carrying that unit on his bench for weeks, and this was the week it finally started: against Carolina, on the night Chuba Hubbard ran for 198 yards. Negative four. Kashir's review, at 10:57 PM: \"Bro wtf goin for 41 points is insane by chuba.\" It was 42. I understand not wanting to look too closely. Parker Washington is in the IR slot with a shoulder, Skattebo scored 6.8, and there are 31 roster moves on this team now.\n\nWhat he needs: he's in, and he and Asim are level at 8-4 for the two seed. Mustafa this week, Bilal next. If either of those is decided by fewer than ten, you know who I'm taking.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "J.J. McCarthy",
+            "position": "QB",
+            "nflTeam": "NYG"
+          },
+          {
+            "slot": "RB",
+            "player": "Cam Skattebo",
+            "position": "RB",
+            "nflTeam": "NYG"
+          },
+          {
+            "slot": "RB",
+            "player": "Blake Corum",
+            "position": "RB",
+            "nflTeam": "LAR"
+          },
+          {
+            "slot": "WR",
+            "player": "Justin Jefferson",
+            "position": "WR",
+            "nflTeam": "MIN"
+          },
+          {
+            "slot": "WR",
+            "player": "Josh Cameron",
+            "position": "WR",
+            "nflTeam": "JAX"
+          },
+          {
+            "slot": "TE",
+            "player": "Trey McBride",
+            "position": "TE",
+            "nflTeam": "ARI"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Amon-Ra St. Brown",
+            "position": "WR",
+            "nflTeam": "DET"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Buccaneers D/ST",
+            "position": "D/ST",
+            "nflTeam": "TB"
+          },
+          {
+            "slot": "K",
+            "player": "Brandon Aubrey",
+            "position": "K",
+            "nflTeam": "DAL"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Jaylen Warren",
+            "position": "RB",
+            "nflTeam": "PIT"
+          },
+          {
+            "player": "Texans D/ST",
+            "position": "D/ST",
+            "nflTeam": "HOU"
+          },
+          {
+            "player": "Braelon Allen",
+            "position": "RB",
+            "nflTeam": "NYJ"
+          },
+          {
+            "player": "Jordan Love",
+            "position": "QB",
+            "nflTeam": "GB"
+          },
+          {
+            "player": "Dylan Sampson",
+            "position": "RB",
+            "nflTeam": "CLE"
+          },
+          {
+            "player": "Travis Hunter",
+            "position": "WR",
+            "nflTeam": "JAX"
+          },
+          {
+            "player": "Brandon Aiyuk",
+            "position": "WR",
+            "nflTeam": "FA"
+          },
+          {
+            "player": "Parker Washington (IR)",
+            "position": "WR",
+            "nflTeam": "JAX"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "deddybaba",
+      "powerRank": 4,
+      "previousPowerRank": 5,
+      "powerScore": 83.6,
+      "titleOdds": 10.1,
+      "titleOddsAmerican": "+890",
+      "playoffOdds": 71.9,
+      "draftGrade": "B-",
+      "tier": "Contender",
+      "archetype": "The No-RB Experiment",
+      "ceilingRank": 8,
+      "record": {
+        "wins": 8,
+        "losses": 4
+      },
+      "pointsFor": 1295.72,
+      "stockUp": "Bucky Irving",
+      "stockDown": "Brock Purdy",
+      "biggestDevelopment": "Clinched at 8-4. Four other managers would have more wins with his schedule.",
+      "nextMatchup": "vs Bazan",
+      "movementReasons": [
+        {
+          "delta": 1.6,
+          "reason": "101.82, beat Bizzy; 8-4 and clinched"
+        },
+        {
+          "delta": 0.4,
+          "reason": "Bucky 28.7; Richardson 16.92 covering Purdy's ankle"
+        }
+      ],
+      "headline": "EVERYBODY WANTS ASIM'S SCHEDULE",
+      "verdict": "101.82, a win over Nabil, 8-4 and a clinched playoff spot. Bucky Irving scored 28.7 on Monday night, a few hours after Nabil told Asim \"you got this.\" Asim's theory is that this was a curse. It didn't take.",
+      "analysis": "Start with the swap test, because Asim is its most interesting patient. Take every team's weekly scores and play them against Asim's twelve opponents. Kashir goes 10-2. Nabil goes 9-3. Yaseen goes 9-3. Arfan goes 9-3. It's one of the three softest schedules in the league, and the man who actually has it went 8-4, which is good and is also fewer wins than four other managers would have gotten out of it.\n\nNow run it the other way. Asim's scores against Naafay's schedule: 4-8. Against Ivan's: 4-8. Against the commissioner's: 4-8. Across all twelve schedules, eight wins is the best Asim can do, and he gets it on exactly three of them, including his own. That's the Luckbox Index in one paragraph, and it's the only time it comes up this week: +2.55, a new record. He has finished in the bottom three of the league four times this season and the top three only three times. He's 8-4.\n\nNone of which is his fault. You play who they put in front of you, and this week it was Nabil, and Asim won with a quarterback he signed on Friday. Brock Purdy sprained an ankle and didn't play. At 4:30 PM Friday Asim added Anthony Richardson, who scored 16.92 in a Colts loss. Fairbairn kicked 17.0, Ollie Gordon had 14.8, and the rest of the lineup was thin enough (Rice 2.9, Kraft 1.9) that it came down to Monday night.\n\nMonday, 12:18 PM, Asim to his own opponent: \"What are the chances Bucky goes for 20 tonight @Nabil \ud83d\ude2d.\" Nabil: \"50/50..but you got this bross.\" Arfan objected to the sportsmanship and asked Mustafa to explain it. Mustafa: \"Nazr bro.\" Asim wasn't worried: \"@Nabil knows what he's doingggg it's been working \ud83e\udd23.\" Bucky Irving went for 28.7. At 9:34 PM: \"Bucky \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\udd25\ud83d\udd25\ud83d\udd25.\" Then, with some wonder: \"Is this the first time Nabil nazr didn't work.\"\n\nWhat he needs: he's in, level with Kashir at 8-4 for the two seed. Bazaan this week, at Yaseen next. Richardson's Colts are on bye, so the quarterback is Purdy's ankle or whoever's on the wire Sunday morning. He's done it before.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Anthony Richardson Sr.",
+            "position": "QB",
+            "nflTeam": "IND"
+          },
+          {
+            "slot": "RB",
+            "player": "Ollie Gordon II",
+            "position": "RB",
+            "nflTeam": "MIA"
+          },
+          {
+            "slot": "RB",
+            "player": "Bucky Irving",
+            "position": "RB",
+            "nflTeam": "TB"
+          },
+          {
+            "slot": "WR",
+            "player": "Rashee Rice",
+            "position": "WR",
+            "nflTeam": "KC"
+          },
+          {
+            "slot": "WR",
+            "player": "Antonio Williams",
+            "position": "WR",
+            "nflTeam": "WSH"
+          },
+          {
+            "slot": "TE",
+            "player": "Tucker Kraft",
+            "position": "TE",
+            "nflTeam": "GB"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Caleb Douglas",
+            "position": "WR",
+            "nflTeam": "MIA"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Broncos D/ST",
+            "position": "D/ST",
+            "nflTeam": "DEN"
+          },
+          {
+            "slot": "K",
+            "player": "Ka'imi Fairbairn",
+            "position": "K",
+            "nflTeam": "HOU"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Bhayshul Tuten",
+            "position": "RB",
+            "nflTeam": "JAX"
+          },
+          {
+            "player": "Kenny Gainwell",
+            "position": "RB",
+            "nflTeam": "TB"
+          },
+          {
+            "player": "Josh Downs",
+            "position": "WR",
+            "nflTeam": "KC"
+          },
+          {
+            "player": "Brock Purdy",
+            "position": "QB",
+            "nflTeam": "SF"
+          },
+          {
+            "player": "Jaguars D/ST",
+            "position": "D/ST",
+            "nflTeam": "JAX"
+          },
+          {
+            "player": "Pat Bryant",
+            "position": "WR",
+            "nflTeam": "DEN"
+          },
+          {
+            "player": "Dalton Schultz",
+            "position": "TE",
+            "nflTeam": "HOU"
+          },
+          {
+            "player": "RJ Harvey (IR)",
+            "position": "RB",
+            "nflTeam": "DEN"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "gang-green",
+      "powerRank": 5,
+      "previousPowerRank": 6,
+      "powerScore": 82.4,
+      "titleOdds": 9.6,
+      "titleOddsAmerican": "+940",
+      "playoffOdds": 70.8,
+      "draftGrade": "C+",
+      "tier": "Contender",
+      "archetype": "The Moonshot",
+      "ceilingRank": 4,
+      "record": {
+        "wins": 7,
+        "losses": 5
+      },
+      "pointsFor": 1282.38,
+      "stockUp": "Chuba Hubbard",
+      "stockDown": "Luther Burden III",
+      "biggestDevelopment": "Hubbard 42.0; clinched; missed the weekly high by 2.12. Softest schedule in the league.",
+      "nextMatchup": "at IVaafay",
+      "movementReasons": [
+        {
+          "delta": 2.6,
+          "reason": "133.72, third straight win; clinched at 7-5"
+        },
+        {
+          "delta": 0.8,
+          "reason": "Hubbard 42.0, the third-best game of the season"
+        }
+      ],
+      "headline": "198 YARDS AND A PLAYOFF SPOT",
+      "verdict": "133.72, a 28-point win over Kashir, three straight wins, 7-5 and clinched. Chuba Hubbard scored 42.0 on Monday night. Yaseen missed the weekly high by 2.12.",
+      "analysis": "Chuba Hubbard ran for a career-high 198 yards and three touchdowns on Monday night, the Panthers took over first place in their division, and Yaseen, who has leaned on Hubbard all year, got 42.0 points out of it. That's the third-best game anyone in this league has had this year, behind Gibbs on Thursday and McCaffrey in Week 10. Trevor Lawrence 16.42, Cam Little 15.0, the Jets defense 14.0, Jeanty 12.3, McMillan 10.7. 133.72. Bilal had 135.84. Mustafa, 10:10 PM: \"Almost @Yaseen.\" Yaseen: \"So close man.\" Asim: \"Wow yaseen mA.\" He's finished second, fifth and second in the league over the last three weeks, and the four-game losing streak from October now looks like it happened to someone else.\n\nTwo new numbers on Yaseen, and they pull in opposite directions.\n\nClose games: 1-3. He lost to Kashir by 9.46 in Week 1, to Mustafa by 4.14 in Week 6 and to his brother by 1.58 in Week 9. That's three losses by a combined 15.18 points. Flip two of them and he's 9-3 and arguing with Arfan about the top seed.\n\nSchedule swap: Yaseen has the softest schedule in the league. Every one of the other eleven teams would have won at least seven games against it. Arfan would be 11-1. And Haroon, who is 4-8 in real life, would be 8-4 with his brother's opponents. I ran it the other way too. Yaseen with Haroon's schedule is 6-6. With Bazaan's he's 10-2. With Ivan's he's 3-9.\n\nSo 7-5 is about what it should be: the schedule gave him a couple and the close games took a couple back. What's changed is the last three weeks, and that part is the roster, not the luck. Hubbard, Lawrence and a kicker who's scored 13 or more four weeks running.\n\nWhat he needs: he's in, as the five seed for now. Naafay this week, Asim next. Jeanty, Garrett Wilson and the Jets defense are all on bye, which takes three starters out of a lineup that just scored 133. Hubbard plays.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Trevor Lawrence",
+            "position": "QB",
+            "nflTeam": "JAX"
+          },
+          {
+            "slot": "RB",
+            "player": "Ashton Jeanty",
+            "position": "RB",
+            "nflTeam": "LV"
+          },
+          {
+            "slot": "RB",
+            "player": "Chuba Hubbard",
+            "position": "RB",
+            "nflTeam": "CAR"
+          },
+          {
+            "slot": "WR",
+            "player": "Garrett Wilson",
+            "position": "WR",
+            "nflTeam": "NYJ"
+          },
+          {
+            "slot": "WR",
+            "player": "Luther Burden III",
+            "position": "WR",
+            "nflTeam": "CHI"
+          },
+          {
+            "slot": "TE",
+            "player": "Harold Fannin Jr.",
+            "position": "TE",
+            "nflTeam": "CLE"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Tetairoa McMillan",
+            "position": "WR",
+            "nflTeam": "CAR"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Jets D/ST",
+            "position": "D/ST",
+            "nflTeam": "NYJ"
+          },
+          {
+            "slot": "K",
+            "player": "Cam Little",
+            "position": "K",
+            "nflTeam": "JAX"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Stefon Diggs",
+            "position": "WR",
+            "nflTeam": "WSH"
+          },
+          {
+            "player": "Mike Washington Jr.",
+            "position": "RB",
+            "nflTeam": "LV"
+          },
+          {
+            "player": "Jordyn Tyson",
+            "position": "WR",
+            "nflTeam": "NO"
+          },
+          {
+            "player": "Bryce Young",
+            "position": "QB",
+            "nflTeam": "CAR"
+          },
+          {
+            "player": "Justice Hill",
+            "position": "RB",
+            "nflTeam": "BAL"
+          },
+          {
+            "player": "Brenton Strange",
+            "position": "TE",
+            "nflTeam": "JAX"
+          },
+          {
+            "player": "Tyjae Spears (IR)",
+            "position": "RB",
+            "nflTeam": "TEN"
+          },
+          {
+            "player": "Jonathon Brooks (IR)",
+            "position": "RB",
+            "nflTeam": "CAR"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "bizzy",
+      "powerRank": 6,
+      "previousPowerRank": 3,
+      "powerScore": 81.6,
+      "titleOdds": 9.3,
+      "titleOddsAmerican": "+975",
+      "playoffOdds": 70.1,
+      "draftGrade": "B+",
+      "tier": "Playoff-caliber",
+      "archetype": "The RB Machine",
+      "ceilingRank": 6,
+      "record": {
+        "wins": 6,
+        "losses": 6
+      },
+      "pointsFor": 1362.9,
+      "stockUp": "Deshaun Watson",
+      "stockDown": "Colston Loveland",
+      "biggestDevelopment": "Weekly finishes swing from first to eleventh; one more win clinches. Loveland hurt his knee.",
+      "nextMatchup": "at Team Noor",
+      "movementReasons": [
+        {
+          "delta": -2.2,
+          "reason": "93.5, lost to DEDDYBABA; 6-6"
+        },
+        {
+          "delta": -1.6,
+          "reason": "Loveland's MCL sprain; Maye still out"
+        }
+      ],
+      "headline": "ONE, ELEVEN, ONE, ELEVEN",
+      "verdict": "93.5, a loss to Asim, 6-6 and sixth. One more win clinches a playoff spot. Colston Loveland scored \u22121.0 and sprained his knee. Nobody in this league swings harder from one week to the next.",
+      "analysis": "Here is where Nabil's team has finished among the twelve each week, in order: sixth, eighth, eleventh, first, eleventh, third, sixth, sixth, first, first, second, eleventh.\n\nThree weekly highs, more than anyone. Three eleventh-place finishes. A season high of 165.24 and a low of 80.16, the widest swing in the league. He's been top-three five times, as often as Arfan, and bottom-three three times, as often as Ivan. There's no middle. If you're building a team for a single-elimination playoff this is either exactly what you want or exactly what you don't, and you won't know which until Sunday afternoon.\n\nThis week was an eleven. Deshaun Watson made his first start at quarterback for Nabil and was fine: 17.4. Emmett Johnson 17.6, Lamb 16.9, Deebo 13.9, Collins 13.2. Then Chase Brown 3.5, a Chargers defense picked up Thursday that scored 1.0, and Colston Loveland, who scored \u22121.0 on Thanksgiving and then left with a knee injury. Nabil, 12:46 PM Thursday: \"Loveland out, most likely for season..it started.\" (The Bears are calling it a sprained MCL, week to week.) Asim, his opponent, offered perspective: \"Mannnn Loveland is like your 10th option for scoring on your roster brooo losing him don't mean anything smh.\" Arfan offered less: \"Eff your whole life is cooked @Nabil.\" On Wednesday Asim had sent a GIF captioned \"emmet Johnson to my whole team this week,\" and Nabil told him, \"Stop sending nazar to my boy EJ.\" EJ survived. The tight end didn't.\n\nThe close-game number is the one that hurts. Nabil is 1-3 in games decided by ten or fewer: he lost by 1.9, by 5.96 and by 8.32, and the one he won, he won by 0.38. That's three losses by 16.18 points total. With Asim's schedule or Arfan's, he's 9-3.\n\nWhat he needs: one win in two tries. At Haroon this week, Bazaan at home next. Only two teams below him can still reach seven wins, so the first one clinches it. Even at 6-8 he'd probably survive, because he's third in the league in points and that's been the tiebreaker. Jason Sanders is on bye. Kenneth Walker scored 0.0 on the bench again.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Deshaun Watson",
+            "position": "QB",
+            "nflTeam": "CLE"
+          },
+          {
+            "slot": "RB",
+            "player": "Emmett Johnson",
+            "position": "RB",
+            "nflTeam": "KC"
+          },
+          {
+            "slot": "RB",
+            "player": "Chase Brown",
+            "position": "RB",
+            "nflTeam": "CIN"
+          },
+          {
+            "slot": "WR",
+            "player": "Nico Collins",
+            "position": "WR",
+            "nflTeam": "HOU"
+          },
+          {
+            "slot": "WR",
+            "player": "CeeDee Lamb",
+            "position": "WR",
+            "nflTeam": "DAL"
+          },
+          {
+            "slot": "TE",
+            "player": "Colston Loveland",
+            "position": "TE",
+            "nflTeam": "CHI"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Deebo Samuel Sr.",
+            "position": "WR",
+            "nflTeam": "SF"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Chargers D/ST",
+            "position": "D/ST",
+            "nflTeam": "LAC"
+          },
+          {
+            "slot": "K",
+            "player": "Jason Sanders",
+            "position": "K",
+            "nflTeam": "NYJ"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Kenneth Walker III",
+            "position": "RB",
+            "nflTeam": "KC"
+          },
+          {
+            "player": "Tyler Shough",
+            "position": "QB",
+            "nflTeam": "NO"
+          },
+          {
+            "player": "Keenan Allen",
+            "position": "WR",
+            "nflTeam": "SF"
+          },
+          {
+            "player": "Lions D/ST",
+            "position": "D/ST",
+            "nflTeam": "DET"
+          },
+          {
+            "player": "Samaje Perine",
+            "position": "RB",
+            "nflTeam": "CIN"
+          },
+          {
+            "player": "Packers D/ST",
+            "position": "D/ST",
+            "nflTeam": "GB"
+          },
+          {
+            "player": "Kaleb Johnson",
+            "position": "RB",
+            "nflTeam": "GB"
+          },
+          {
+            "player": "Drake Maye (IR)",
+            "position": "QB",
+            "nflTeam": "NE"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "rambam",
+      "powerRank": 7,
+      "previousPowerRank": 9,
+      "powerScore": 75.0,
+      "titleOdds": 7.0,
+      "titleOddsAmerican": "+1330",
+      "playoffOdds": 64.4,
+      "draftGrade": "B",
+      "tier": "Playoff-caliber",
+      "archetype": "The Venture Portfolio",
+      "ceilingRank": 5,
+      "record": {
+        "wins": 6,
+        "losses": 6
+      },
+      "pointsFor": 1179.92,
+      "stockUp": "Jonathan Taylor",
+      "stockDown": "Ryan Flournoy",
+      "biggestDevelopment": "Season low (43.86) and season high (124.74) in back-to-back weeks; one win clinches.",
+      "nextMatchup": "at Team MBK",
+      "movementReasons": [
+        {
+          "delta": 3.2,
+          "reason": "124.74, a season high one week after the season low"
+        },
+        {
+          "delta": 1.6,
+          "reason": "6-6 and one win from clinching; Taylor 31.4"
+        }
+      ],
+      "headline": "FORTY-THREE, THEN ONE TWENTY-FOUR",
+      "verdict": "124.74 over Mustafa. 6-6, seventh, and one win from a playoff spot. The season low and the season high came in back-to-back weeks. The last two opponents are the top two teams on this board.",
+      "analysis": "Last week this team scored 43.86, the lowest total anyone has posted all year. This week it scored 124.74, its best of the season. Same quarterback. Same running back. Jonathan Taylor was held to 27 total yards one Thursday and scored 31.4 ten days later. C.J. Stroud 24.54. Rome Odunze 23.7, including the touchdown with three seconds left that beat Detroit on Thanksgiving. The Patriots defense and Tyler Bass, both new, 11.0 each. Etienne 9.4, Warren 9.3. Matthew Golden 4.4 and Ryan Flournoy 0.0 were the misses, with Egbuka's 16.9 on the bench.\n\nThe commissioner made five roster moves between Wednesday and Sunday (the season total is 29 now, fifth-most in the league): the Giants defense in and out, Omar Cooper, Jack Bech, Austin Ekeler, the Patriots defense. Emanuel Wilson, one of the three players who came back in the Lamb trade, was released on Wednesday, so the tracker stops counting him.\n\nThe consistency number says what the last two weeks already told you. Weekly finishes, in order: eleventh, sixth, ninth, fifth, fourth, second, ninth, eleventh, third, eleventh, twelfth, fifth. Only Nabil swings wider. Four bottom-three weeks, two top-three weeks, and no way to know which one is coming.\n\nOn Monday the commissioner posted, \"Standings after this week gonna have the ai so confused.\" Here's the math, and it's short. One win clinches. Among the teams outside the top five, only Nabil and Mustafa can still get to seven wins, so at 7-7 this team can't finish lower than eighth. Lose both and it's 6-8 with 1,179.92 points, which is fewer than Haroon, Ivan and Naafay have, and points have been the tiebreaker.\n\nSo: one win, against these two. At Bilal, then Arfan at home. They're first and second on this board. And the schedule-swap test has a cruel footnote for this one. If the commissioner's team had played Bilal's schedule all year, with its own scores, it would be 1-11. It now gets one game of Bilal's schedule, and it's Bilal. Taylor and Tyler Warren are both on bye.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "C.J. Stroud",
+            "position": "QB",
+            "nflTeam": "HOU"
+          },
+          {
+            "slot": "RB",
+            "player": "Travis Etienne Jr.",
+            "position": "RB",
+            "nflTeam": "NO"
+          },
+          {
+            "slot": "RB",
+            "player": "Jonathan Taylor",
+            "position": "RB",
+            "nflTeam": "IND"
+          },
+          {
+            "slot": "WR",
+            "player": "Rome Odunze",
+            "position": "WR",
+            "nflTeam": "CHI"
+          },
+          {
+            "slot": "WR",
+            "player": "Matthew Golden",
+            "position": "WR",
+            "nflTeam": "GB"
+          },
+          {
+            "slot": "TE",
+            "player": "Tyler Warren",
+            "position": "TE",
+            "nflTeam": "IND"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Ryan Flournoy",
+            "position": "WR",
+            "nflTeam": "DAL"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Patriots D/ST",
+            "position": "D/ST",
+            "nflTeam": "NE"
+          },
+          {
+            "slot": "K",
+            "player": "Tyler Bass",
+            "position": "K",
+            "nflTeam": "BUF"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Emeka Egbuka",
+            "position": "WR",
+            "nflTeam": "TB"
+          },
+          {
+            "player": "Jayden Daniels",
+            "position": "QB",
+            "nflTeam": "WSH"
+          },
+          {
+            "player": "Kaelon Black",
+            "position": "RB",
+            "nflTeam": "SF"
+          },
+          {
+            "player": "Seth McGowan",
+            "position": "RB",
+            "nflTeam": "IND"
+          },
+          {
+            "player": "Omar Cooper Jr.",
+            "position": "WR",
+            "nflTeam": "NYJ"
+          },
+          {
+            "player": "Jack Bech",
+            "position": "WR",
+            "nflTeam": "LV"
+          },
+          {
+            "player": "Austin Ekeler",
+            "position": "RB",
+            "nflTeam": "WSH"
+          },
+          {
+            "player": "TreVeyon Henderson (IR)",
+            "position": "RB",
+            "nflTeam": "NE"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "team-noor",
+      "powerRank": 8,
+      "previousPowerRank": 7,
+      "powerScore": 73.6,
+      "titleOdds": 6.6,
+      "titleOddsAmerican": "+1415",
+      "playoffOdds": 63.1,
+      "draftGrade": "B+",
+      "tier": "Playoff-caliber",
+      "archetype": "The Complete Team",
+      "ceilingRank": 7,
+      "record": {
+        "wins": 4,
+        "losses": 8
+      },
+      "pointsFor": 1291.86,
+      "stockUp": "Kyren Williams",
+      "stockDown": "Josh Allen",
+      "biggestDevelopment": "Week's low, 77.84. Needs two wins and help; 8-4 with his brother's schedule.",
+      "nextMatchup": "vs Bizzy",
+      "movementReasons": [
+        {
+          "delta": -3.0,
+          "reason": "77.84, the week's low; three straight losses, 4-8"
+        },
+        {
+          "delta": -1.2,
+          "reason": "Allen 3.54, Chase 2.0; no top-six score since Week 6"
+        }
+      ],
+      "headline": "WHAT HAROON NEEDS",
+      "verdict": "77.84, the lowest score in the league this week, a 46-point loss to Arfan, three straight defeats. 4-8. Josh Allen scored 3.54 and Ja'Marr Chase scored 2.0. He needs two wins and one break.",
+      "analysis": "What he needs, in order.\n\nOne: beat Nabil this week.\n\nTwo: beat Ivan next week.\n\nThree: at 6-8, have more points than the other teams at 6-8. He has 1,291.86 today, the most of any team outside the top five except Nabil, and ties have gone to points all year.\n\nFour: get one break. Mustafa losing once is the likeliest. The commissioner's team losing twice also works.\n\nThat's the list. The first two items are the hard part, because of what this team has turned into. Haroon opened the season with weekly finishes of tenth, first and first: back-to-back weekly highs in September. He hasn't posted a top-six score since Week 6. The last six weeks, in order: eighth, ninth, seventh, ninth, seventh, twelfth. That isn't bad luck. That's a team that stopped scoring.\n\nThursday night was the bottom. Josh Allen played in the weather in Buffalo, the Bills won 13-10, and Allen scored 3.54. Haroon, 10:28 PM: \"3 back to back low scoring games from Allen.\" Twenty-six seconds later: \"Well 2.\" Then, after checking: \"He played ok against the Jets.\" He fact-checked his own complaint in real time and it still came out bad: 22.34, 12.16, 3.54 over the last three. Ja'Marr Chase scored 2.0. Breece Hall 2.3. Kyren Williams and Christian Watson had 14.5 each, Kittle and Aaron Jones 12.5 each, and it added up to 77.84 against the best team in the league.\n\nTwo of the new numbers are about what might have been. Haroon is 1-3 in games decided by ten or fewer: he lost by 8.96, 9.36 and 7.54. That's 25.86 points between 4-8 and 7-5. And the schedule swap has a family angle. Give Haroon his brother Yaseen's schedule and he's 8-4. Give Yaseen Haroon's and Yaseen is 6-6. They've had nearly the same season in points. One of them clinched on Monday.\n\nNabil's next, and Nabil needs one win to clinch. Somebody's season gets a lot simpler on Sunday.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Josh Allen",
+            "position": "QB",
+            "nflTeam": "BUF"
+          },
+          {
+            "slot": "RB",
+            "player": "Breece Hall",
+            "position": "RB",
+            "nflTeam": "NYJ"
+          },
+          {
+            "slot": "RB",
+            "player": "Kyren Williams",
+            "position": "RB",
+            "nflTeam": "LAR"
+          },
+          {
+            "slot": "WR",
+            "player": "Ja'Marr Chase",
+            "position": "WR",
+            "nflTeam": "CIN"
+          },
+          {
+            "slot": "WR",
+            "player": "Christian Watson",
+            "position": "WR",
+            "nflTeam": "GB"
+          },
+          {
+            "slot": "TE",
+            "player": "George Kittle",
+            "position": "TE",
+            "nflTeam": "SF"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Aaron Jones Sr.",
+            "position": "RB",
+            "nflTeam": "MIN"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Bengals D/ST",
+            "position": "D/ST",
+            "nflTeam": "CIN"
+          },
+          {
+            "slot": "K",
+            "player": "Evan McPherson",
+            "position": "K",
+            "nflTeam": "CIN"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Jaylen Waddle",
+            "position": "WR",
+            "nflTeam": "DEN"
+          },
+          {
+            "player": "Mark Andrews",
+            "position": "TE",
+            "nflTeam": "BAL"
+          },
+          {
+            "player": "Jared Goff",
+            "position": "QB",
+            "nflTeam": "DET"
+          },
+          {
+            "player": "Tre Tucker",
+            "position": "WR",
+            "nflTeam": "LV"
+          },
+          {
+            "player": "49ers D/ST",
+            "position": "D/ST",
+            "nflTeam": "SF"
+          },
+          {
+            "player": "Tutu Atwell",
+            "position": "WR",
+            "nflTeam": "LAR"
+          },
+          {
+            "player": "Xavier Hutchinson",
+            "position": "WR",
+            "nflTeam": "HOU"
+          },
+          {
+            "player": "J.K. Dobbins (IR)",
+            "position": "RB",
+            "nflTeam": "DEN"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "mustafas-magnificent-team",
+      "powerRank": 9,
+      "previousPowerRank": 8,
+      "powerScore": 70.6,
+      "titleOdds": 5.9,
+      "titleOddsAmerican": "+1595",
+      "playoffOdds": 60.5,
+      "draftGrade": "C-",
+      "tier": "Fringe contender",
+      "archetype": "The Deep Bench",
+      "ceilingRank": 10,
+      "record": {
+        "wins": 5,
+        "losses": 7
+      },
+      "pointsFor": 1165.5,
+      "stockUp": "DeVonta Smith",
+      "stockDown": "Saquon Barkley",
+      "biggestDevelopment": "Holding the eighth seat at 5-7 on a 3-0 record in close games; wins out and he's in.",
+      "nextMatchup": "at Chief sheikh",
+      "movementReasons": [
+        {
+          "delta": -0.8,
+          "reason": "113.36, lost to RamBam; 5-7 and holding the last seat; Barkley's stinger"
+        }
+      ],
+      "headline": "THREE QUESTIONS ABOUT A 5-7 TEAM IN A PLAYOFF SPOT",
+      "verdict": "113.36 and a loss to the commissioner's team. 5-7, still holding the eighth and last seat. DeVonta Smith had 200 yards on Thanksgiving and scored 37.5. Saquon Barkley left with a stinger at 0.7.",
+      "analysis": "One. How is this team in a playoff spot?\n\nClose games. Mustafa is 3-0 in games decided by ten points or fewer: Bazaan by 9.48, Yaseen by 4.14, Ivan by 4.46. Only Kashir has more. Take those three away and he's 2-10. The other number is the opposite of Nabil's. Mustafa and Ivan are the two steadiest scorers in the league, week to week, and what Mustafa has been steady at is eighth through eleventh place. In twelve weeks he has posted a top-six score twice. Both were in the last three weeks. The team that's holding the eighth seed is a better team than the one that earned it.\n\nTwo. What happened Thursday?\n\nDeVonta Smith happened. Two hundred yards and two touchdowns as the Eagles came back from 31-10 down to beat Dallas 39-38, the biggest comeback in the history of Thanksgiving football, and 37.5 points for Mustafa. Asim, 6:22 PM: \"Smith broooo @Mustafa \ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\udd25.\" Then, covering himself: \"No nazr I got him in the other league lmaoo.\" Thirty-six minutes later Haroon filed a report on what I take to be the same receiver: \"The Nazr is too strong. Landed right on his tail bone.\" Mustafa: \"Asimmmmmmm.\" Haroon again: \"That man still caught it with a busted tail bone.\" Smith finished with 37.5 anyway. Barkley wasn't as lucky: he took a stinger early, reportedly his third in a few weeks, and finished at 0.7. Mustafa enjoyed the game anyway (\"Eff them cowboys,\" \"Let's goooo,\" \"What a game\"), and then Patrick Mahomes scored 7.16 in the Buffalo weather that night. 10:27 PM: \"Man this bad weather game messed up my fantasy team.\" He lost by 11.38.\n\nAlso, a correction to something I said last week. I wrote that Mustafa doesn't read this site. Tuesday at 12:29 PM: \"Bruhhh according to the website Asim is the biggest luckbox.\" He reads it. Asim's reply: \"No longer bro you won the weekly high it's you now, you got unluckiest and luckiest box both in one season!\"\n\nThree. What does he need?\n\nWin both and he's in. At Kashir this week, Naafay at home next, and at 7-7 nobody below him can catch him. Win one and it goes to points, where his 1,165.5 loses to Haroon, Ivan and Naafay. The swap test isn't encouraging about this week: with Kashir's schedule, Mustafa would have two wins. But he's 3-0 in close ones. The other guy is 5-0. The Naafay game in Week 14 may be for the seat.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Patrick Mahomes",
+            "position": "QB",
+            "nflTeam": "KC"
+          },
+          {
+            "slot": "RB",
+            "player": "Omarion Hampton",
+            "position": "RB",
+            "nflTeam": "LAC"
+          },
+          {
+            "slot": "RB",
+            "player": "Saquon Barkley",
+            "position": "RB",
+            "nflTeam": "PHI"
+          },
+          {
+            "slot": "WR",
+            "player": "DeVonta Smith",
+            "position": "WR",
+            "nflTeam": "PHI"
+          },
+          {
+            "slot": "WR",
+            "player": "DJ Moore",
+            "position": "WR",
+            "nflTeam": "BUF"
+          },
+          {
+            "slot": "TE",
+            "player": "Travis Kelce",
+            "position": "TE",
+            "nflTeam": "KC"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Zach Charbonnet",
+            "position": "RB",
+            "nflTeam": "SEA"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Vikings D/ST",
+            "position": "D/ST",
+            "nflTeam": "MIN"
+          },
+          {
+            "slot": "K",
+            "player": "Drew Stevens",
+            "position": "K",
+            "nflTeam": "WSH"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Ladd McConkey",
+            "position": "WR",
+            "nflTeam": "LAC"
+          },
+          {
+            "player": "Isaiah Likely",
+            "position": "TE",
+            "nflTeam": "NYG"
+          },
+          {
+            "player": "Germie Bernard",
+            "position": "WR",
+            "nflTeam": "PIT"
+          },
+          {
+            "player": "Makai Lemon",
+            "position": "WR",
+            "nflTeam": "PHI"
+          },
+          {
+            "player": "Bills D/ST",
+            "position": "D/ST",
+            "nflTeam": "BUF"
+          },
+          {
+            "player": "Kimani Vidal",
+            "position": "RB",
+            "nflTeam": "LAC"
+          },
+          {
+            "player": "Cairo Santos",
+            "position": "K",
+            "nflTeam": "CHI"
+          },
+          {
+            "player": "Tank Bigsby (IR)",
+            "position": "RB",
+            "nflTeam": "PHI"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "ivaafay",
+      "powerRank": 10,
+      "previousPowerRank": 11,
+      "powerScore": 69.8,
+      "titleOdds": 5.7,
+      "titleOddsAmerican": "+1655",
+      "playoffOdds": 59.8,
+      "draftGrade": "B",
+      "tier": "Fringe contender",
+      "archetype": "The Bijan Build",
+      "ceilingRank": 9,
+      "record": {
+        "wins": 4,
+        "losses": 8
+      },
+      "pointsFor": 1246.06,
+      "stockUp": "Javonte Williams",
+      "stockDown": "Bears D/ST",
+      "biggestDevelopment": "Season-high 130.4. Would be 8-4 with Mustafa's or Yaseen's schedule; plays both next.",
+      "nextMatchup": "vs Gang Green",
+      "movementReasons": [
+        {
+          "delta": 2.8,
+          "reason": "130.4, a season high and a second straight win"
+        }
+      ],
+      "headline": "IN ANOTHER LEAGUE, NAAFAY IS 8-4",
+      "verdict": "130.4, a 15-point win over Bazaan, two straight wins. 4-8. Javonte Williams 31.8, Bijan Robinson 25.3, Caleb Williams 25.3. The two schedules that would have made him 8-4 belong to his last two opponents.",
+      "analysis": "I ran every team's weekly scores against every other team's schedule this week, all 144 combinations, and the result I keep looking at is Naafay's row.\n\nWith his own schedule: 4-8.\n\nWith Mustafa's schedule: 8-4.\n\nWith Yaseen's schedule: 8-4.\n\nWith Ivan's schedule, for the record: 2-10, so it could be worse.\n\nSame roster. Same lineup decisions. Same points, every week. He just needed to be standing somewhere else when the opponents were handed out. And here's the part I didn't expect when I built the table. Naafay's last two games of the regular season are against Yaseen and then Mustafa. The two men whose schedules he should have had. He finally gets a turn at each.\n\nHe arrives hot. 130.4 is his best score of the season and the fourth-best in the league this week. Javonte Williams ran for 31.8 in the Cowboys' 39-38 loss on Thanksgiving. Caleb Williams threw for 25.3 in the Bears' 39-35 win the same afternoon. Bijan Robinson added 25.3. Metcalf 11.1, Bates 10.0, Pickens 9.2. And a small decision that mattered: on Wednesday he claimed the Browns defense and benched the Bears. The Browns scored 9.0. The Bears defense, in a game with 74 points in it, scored \u22124.0. Naafay didn't post in the chat all week. He didn't need to.\n\nThe consistency number backs up the alternate universe. Naafay has finished in the top half of the league six times in twelve weeks. That's the same as Yaseen, who's 7-5, and the commissioner's team, which is 6-6. He's been bottom-three only twice. He's 1-2 in close games. There's nothing in the weekly scores that says 4-8 except the eight.\n\nWhat he needs: both. Beat Yaseen, beat Mustafa, finish 6-8. If he does, he passes Mustafa, because he'd have just beaten him and he's 80 points up on him for the season. After that he needs one more team to come back to him, and he'd hold the points tiebreaker over the commissioner's team by 66. ESPN says 26 percent. Two weeks ago it said 6.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Caleb Williams",
+            "position": "QB",
+            "nflTeam": "CHI"
+          },
+          {
+            "slot": "RB",
+            "player": "Bijan Robinson",
+            "position": "RB",
+            "nflTeam": "ATL"
+          },
+          {
+            "slot": "RB",
+            "player": "Javonte Williams",
+            "position": "RB",
+            "nflTeam": "DAL"
+          },
+          {
+            "slot": "WR",
+            "player": "George Pickens",
+            "position": "WR",
+            "nflTeam": "DAL"
+          },
+          {
+            "slot": "WR",
+            "player": "DK Metcalf",
+            "position": "WR",
+            "nflTeam": "PIT"
+          },
+          {
+            "slot": "TE",
+            "player": "Chig Okonkwo",
+            "position": "TE",
+            "nflTeam": "WSH"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Jadarian Price",
+            "position": "RB",
+            "nflTeam": "SEA"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Browns D/ST",
+            "position": "D/ST",
+            "nflTeam": "CLE"
+          },
+          {
+            "slot": "K",
+            "player": "Jake Bates",
+            "position": "K",
+            "nflTeam": "DET"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Kyle Pitts Sr.",
+            "position": "TE",
+            "nflTeam": "ATL"
+          },
+          {
+            "player": "Jordan Mason",
+            "position": "RB",
+            "nflTeam": "MIN"
+          },
+          {
+            "player": "Jordan Addison",
+            "position": "WR",
+            "nflTeam": "MIN"
+          },
+          {
+            "player": "Alvin Kamara",
+            "position": "RB",
+            "nflTeam": "NO"
+          },
+          {
+            "player": "Khalil Shakir",
+            "position": "WR",
+            "nflTeam": "BUF"
+          },
+          {
+            "player": "Bears D/ST",
+            "position": "D/ST",
+            "nflTeam": "CHI"
+          },
+          {
+            "player": "Courtland Sutton",
+            "position": "WR",
+            "nflTeam": "DEN"
+          },
+          {
+            "player": "Davante Adams (IR)",
+            "position": "WR",
+            "nflTeam": "LAR"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "i-eat-ass",
+      "powerRank": 11,
+      "previousPowerRank": 10,
+      "powerScore": 68.0,
+      "titleOdds": 5.3,
+      "titleOddsAmerican": "+1785",
+      "playoffOdds": 58.3,
+      "draftGrade": "B-",
+      "tier": "Fringe contender",
+      "archetype": "The Volatility Bet",
+      "ceilingRank": 11,
+      "record": {
+        "wins": 4,
+        "losses": 8
+      },
+      "pointsFor": 1260.2,
+      "stockUp": "Chris Rodriguez Jr.",
+      "stockDown": "Mike Evans",
+      "biggestDevelopment": "Lost with a season-high 132.56. Nobody in the league wins more than five with his schedule.",
+      "nextMatchup": "at HNFNR AIN'T BUSY",
+      "movementReasons": [
+        {
+          "delta": -1.2,
+          "reason": "Third straight loss, by 3.28; 4-8"
+        },
+        {
+          "delta": 0.4,
+          "reason": "132.56, a season high against the weekly high"
+        }
+      ],
+      "headline": "NOBODY WINS WITH IVAN'S SCHEDULE",
+      "verdict": "132.56, his best score of the season and the third-best in the league this week, and a loss by 3.28 to the weekly high. Three straight losses. 4-8. Also, he spoke.",
+      "analysis": "Take all twelve teams. Take each one's actual weekly scores. Now play them against Ivan's twelve opponents instead of their own.\n\nThe best anyone does is five wins. Nabil, Kashir and Haroon each go 5-7. Arfan, who is 9-3 in real life and first on this board, goes 4-8. Yaseen goes 3-9. Naafay and Bazaan go 2-10. Ivan went 4-8. It's the hardest schedule in the league and it isn't close: the average team wins 3.7 games against it, and the next-hardest, Bilal's, is 4.2. Ivan has had 1,431.58 points scored against him, 56 more than anyone else.\n\nThe last three weeks are the schedule in miniature. In Week 10 he played Yaseen, who had the second-highest score in the league that week. In Week 11 he played Mustafa, who had the highest. This week he played Bilal, who had the highest. Three straight losses, to opponents who finished second, first and first. This one he lost with his best score of the year: Chris Rodriguez 21.8, the Commanders defense 20.0, McCaffrey 16.6, Olave 16.4, Hockenson 15.8, Fernando Mendoza 11.96 in his first NFL win, Jameson Williams 11.0. 132.56 beats nine of the other eleven teams. He drew Gibbs on Thanksgiving and lost by 3.28.\n\nWhich is what finally got him talking. Thursday, 3:11 PM, his first message in this chat since October 19: \"@Bilal Relaaaaxxxx give the ball to J-mo lol.\" J-mo is Jameson Williams, Ivan's Lion, who was watching Bilal's Lion run for 205 yards. Five weeks of silence, and that's the sentence. I respect it.\n\nThe consistency number is on his side too. Ivan and Mustafa are the two steadiest scorers in the league, and Ivan averages 105.0 a week to Mustafa's 97.1. Eight points a week better, and a game behind him in the standings. See the first paragraph.\n\nWhat he needs: at Arfan this week, Haroon at home next. Win both and he's 6-8, and his 1,260.2 points would beat the commissioner's team and Mustafa in a tiebreaker today. Mendoza's Raiders are on bye, so it's Kirk Cousins against the No. 1 team. ESPN says 14 percent. The schedule says of course it does.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Fernando Mendoza",
+            "position": "QB",
+            "nflTeam": "LV"
+          },
+          {
+            "slot": "RB",
+            "player": "Christian McCaffrey",
+            "position": "RB",
+            "nflTeam": "SF"
+          },
+          {
+            "slot": "RB",
+            "player": "Chris Rodriguez Jr.",
+            "position": "RB",
+            "nflTeam": "JAX"
+          },
+          {
+            "slot": "WR",
+            "player": "Chris Olave",
+            "position": "WR",
+            "nflTeam": "NO"
+          },
+          {
+            "slot": "WR",
+            "player": "Jameson Williams",
+            "position": "WR",
+            "nflTeam": "DET"
+          },
+          {
+            "slot": "TE",
+            "player": "T.J. Hockenson",
+            "position": "TE",
+            "nflTeam": "MIN"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Jakobi Meyers",
+            "position": "WR",
+            "nflTeam": "JAX"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Commanders D/ST",
+            "position": "D/ST",
+            "nflTeam": "WSH"
+          },
+          {
+            "slot": "K",
+            "player": "Dominic Zvada",
+            "position": "K",
+            "nflTeam": "NYG"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Woody Marks",
+            "position": "RB",
+            "nflTeam": "HOU"
+          },
+          {
+            "player": "Devaughn Vele",
+            "position": "WR",
+            "nflTeam": "NO"
+          },
+          {
+            "player": "Kirk Cousins",
+            "position": "QB",
+            "nflTeam": "MIN"
+          },
+          {
+            "player": "David Montgomery",
+            "position": "RB",
+            "nflTeam": "HOU"
+          },
+          {
+            "player": "Mike Evans",
+            "position": "WR",
+            "nflTeam": "SF"
+          },
+          {
+            "player": "Mike Gesicki",
+            "position": "TE",
+            "nflTeam": "CIN"
+          },
+          {
+            "player": "A.J. Brown (IR)",
+            "position": "WR",
+            "nflTeam": "NE"
+          },
+          {
+            "player": "Jeremiyah Love (IR)",
+            "position": "RB",
+            "nflTeam": "ARI"
+          }
+        ]
+      }
+    },
+    {
+      "teamId": "bazan",
+      "powerRank": 12,
+      "previousPowerRank": 12,
+      "powerScore": 63.2,
+      "titleOdds": 4.3,
+      "titleOddsAmerican": "+2225",
+      "playoffOdds": 54.1,
+      "draftGrade": "C+",
+      "tier": "Fragile",
+      "archetype": "The Nuclear Core",
+      "ceilingRank": 12,
+      "record": {
+        "wins": 4,
+        "losses": 8
+      },
+      "pointsFor": 1118.32,
+      "stockUp": "Cam Ward",
+      "stockDown": "Geno Smith",
+      "biggestDevelopment": "Bottom-three finish in seven of twelve weeks; left 85.78 on the bench, enough for the weekly high.",
+      "nextMatchup": "at DEDDYBABA",
+      "movementReasons": [
+        {
+          "delta": -0.6,
+          "reason": "Fourth straight loss; Ward 24.42 and Coker 25.2 on the bench"
+        }
+      ],
+      "headline": "SEVEN OF TWELVE",
+      "verdict": "115.62 and a loss to Naafay, the fourth straight. 4-8. Bazaan has finished in the bottom three of the league in seven of twelve weeks. This wasn't one of them, and he left the weekly high on his bench.",
+      "analysis": "The consistency table has a number on it that no other team is close to. Bazaan has finished tenth, eleventh or twelfth in the league in seven of twelve weeks: Weeks 2, 4, 5, 7, 9, 10 and 11. Nobody else has done it more than four times. He averages 93.2 points a week, the lowest in the league. His two top-three finishes were Week 1 and the weekly high in Week 6, and everything since has looked like the other seven.\n\nSo this week was a surprise. 115.62 is his best score since that Week 6 hundo. D'Andre Swift 25.7, James Cook 19.0, Carnell Tate 18.1, Adonai Mitchell 14.0, the Chiefs defense 11.0. And it could have been a lot more. The bench: Jalen Coker 25.2. Cam Ward 24.42. Kyle Monangai 15.4. That's 85.78 points sitting down. Put Ward in for the quarterback he started and Coker in for Malik Nabers (9.7), and Bazaan scores 142.02. Bilal won the weekly high with 135.84. Arfan left the hundo on his bench this week and so did Bazaan, and Bilal walked out with it. Bazaan lost by 14.78.\n\nAbout that quarterback. On Wednesday the Steelers released Aaron Rodgers, and at 12:26 PM so did Bazaan, who replaced him with Justin Herbert. Herbert was in the concussion protocol and didn't play. At 1:27 PM, Bazaan: \"One of them just retired. My QBs r cursed.\" (Released, for now. But I take the point.) Sunday at 11:51 AM he dropped Herbert and signed Geno Smith, who started and scored 13.52 while Ward put up 24.42 behind him, the second week running he's outscored the starter from the bench. That's seven starting quarterbacks in seven weeks: Huntley, Murray, Jackson, Willis, Lock, Nix, Smith. The season total is 68 roster moves.\n\nOne more number, and it's the unkind one. Bazaan's schedule is the fourth-softest in the league. Arfan would be 11-1 against it. Yaseen would be 10-2. Kashir would be 9-3. Bazaan is 4-8.\n\nWhat he needs: win at Asim, win at Nabil, and then a lot of help, because his 1,118.32 points are the fewest in the league and he loses every tiebreaker there is. ESPN says 10 percent. Geno Smith and Adonai Mitchell are on bye this week, which means the quarterback will be Cam Ward. It took a bye week to get him there.",
+      "roster": {
+        "starters": [
+          {
+            "slot": "QB",
+            "player": "Geno Smith",
+            "position": "QB",
+            "nflTeam": "NYJ"
+          },
+          {
+            "slot": "RB",
+            "player": "James Cook III",
+            "position": "RB",
+            "nflTeam": "BUF"
+          },
+          {
+            "slot": "RB",
+            "player": "D'Andre Swift",
+            "position": "RB",
+            "nflTeam": "CHI"
+          },
+          {
+            "slot": "WR",
+            "player": "Malik Nabers",
+            "position": "WR",
+            "nflTeam": "NYG"
+          },
+          {
+            "slot": "WR",
+            "player": "Carnell Tate",
+            "position": "WR",
+            "nflTeam": "TEN"
+          },
+          {
+            "slot": "TE",
+            "player": "Pat Freiermuth",
+            "position": "TE",
+            "nflTeam": "PIT"
+          },
+          {
+            "slot": "FLEX",
+            "player": "Adonai Mitchell",
+            "position": "WR",
+            "nflTeam": "NYJ"
+          },
+          {
+            "slot": "D/ST",
+            "player": "Chiefs D/ST",
+            "position": "D/ST",
+            "nflTeam": "KC"
+          },
+          {
+            "slot": "K",
+            "player": "Will Reichard",
+            "position": "K",
+            "nflTeam": "MIN"
+          }
+        ],
+        "bench": [
+          {
+            "player": "Kyle Monangai",
+            "position": "RB",
+            "nflTeam": "CHI"
+          },
+          {
+            "player": "Jalen Coker",
+            "position": "WR",
+            "nflTeam": "CAR"
+          },
+          {
+            "player": "Ray Davis",
+            "position": "RB",
+            "nflTeam": "BUF"
+          },
+          {
+            "player": "Konata Mumpfield",
+            "position": "WR",
+            "nflTeam": "LAR"
+          },
+          {
+            "player": "Bo Nix",
+            "position": "QB",
+            "nflTeam": "DEN"
+          },
+          {
+            "player": "Cam Ward",
+            "position": "QB",
+            "nflTeam": "TEN"
+          },
+          {
+            "player": "Elic Ayomanor",
+            "position": "WR",
+            "nflTeam": "TEN"
+          },
+          {
+            "player": "Lamar Jackson (IR)",
+            "position": "QB",
+            "nflTeam": "BAL"
+          }
+        ]
+      }
+    }
+  ]
+}
