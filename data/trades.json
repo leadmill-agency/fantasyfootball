@@ -57,6 +57,10 @@
                 "12": {
                   "points": 20.16,
                   "started": false
+                },
+                "13": {
+                  "points": 20.2,
+                  "started": false
                 }
               }
             }
@@ -109,6 +113,10 @@
                 "12": {
                   "points": 14.0,
                   "started": true
+                },
+                "13": {
+                  "points": 0.0,
+                  "started": false
                 }
               }
             }
@@ -168,6 +176,10 @@
                 "12": {
                   "points": 31.4,
                   "started": true
+                },
+                "13": {
+                  "points": 0.0,
+                  "started": false
                 }
               }
             },
@@ -209,6 +221,10 @@
                   "started": false
                 },
                 "12": {
+                  "points": 0.0,
+                  "started": false
+                },
+                "13": {
                   "points": 0.0,
                   "started": false
                 }
@@ -299,6 +315,10 @@
                 "12": {
                   "points": 16.9,
                   "started": true
+                },
+                "13": {
+                  "points": 18.4,
+                  "started": true
                 }
               }
             },
@@ -342,6 +362,10 @@
                 "12": {
                   "points": 3.5,
                   "started": true
+                },
+                "13": {
+                  "points": 8.3,
+                  "started": true
                 }
               }
             },
@@ -384,6 +408,10 @@
                 },
                 "12": {
                   "points": 17.6,
+                  "started": true
+                },
+                "13": {
+                  "points": 4.5,
                   "started": true
                 }
               }
@@ -444,6 +472,10 @@
                 "12": {
                   "points": 3.54,
                   "started": true
+                },
+                "13": {
+                  "points": 21.68,
+                  "started": true
                 }
               }
             }
@@ -492,6 +524,10 @@
                 "12": {
                   "points": 0.0,
                   "started": false
+                },
+                "13": {
+                  "points": 29.32,
+                  "started": true
                 }
               }
             },
@@ -534,6 +570,10 @@
                 },
                 "12": {
                   "points": 28.7,
+                  "started": true
+                },
+                "13": {
+                  "points": 19.3,
                   "started": true
                 }
               }
@@ -590,6 +630,10 @@
                 "12": {
                   "points": 7.6,
                   "started": true
+                },
+                "13": {
+                  "points": 9.4,
+                  "started": true
                 }
               }
             }
@@ -634,6 +678,10 @@
                 "12": {
                   "points": 4.9,
                   "started": false
+                },
+                "13": {
+                  "points": 7.4,
+                  "started": true
                 }
               }
             },
@@ -672,6 +720,77 @@
                 },
                 "12": {
                   "points": 5.9,
+                  "started": false
+                },
+                "13": {
+                  "points": 5.9,
+                  "started": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-w10-bazan-i-eat-ass",
+      "processedAt": "2026-11 (date not captured)",
+      "processedWeek": 10,
+      "firstWeek": 10,
+      "vetoes": null,
+      "upholds": null,
+      "summary": "A.J. Brown for Carnell Tate, straight up, between Weeks 9 and 10. No debate and no vote on record. The league found out on December 6, when Kashir asked how Bazaan had Tate. Asim: \"It was the most nonchalant trade of the season.\" Brown went to injured reserve; Tate scored 27.7 in Week 13.",
+      "sides": [
+        {
+          "teamId": "bazan",
+          "received": [
+            {
+              "player": "Carnell Tate",
+              "position": "WR",
+              "nflTeam": "TEN",
+              "weeks": {
+                "10": {
+                  "points": 0.0,
+                  "started": false
+                },
+                "11": {
+                  "points": 12.8,
+                  "started": true
+                },
+                "12": {
+                  "points": 18.1,
+                  "started": true
+                },
+                "13": {
+                  "points": 27.7,
+                  "started": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "teamId": "i-eat-ass",
+          "received": [
+            {
+              "player": "A.J. Brown",
+              "position": "WR",
+              "nflTeam": "NE",
+              "weeks": {
+                "10": {
+                  "points": 3.7,
+                  "started": true
+                },
+                "11": {
+                  "points": 0.0,
+                  "started": false
+                },
+                "12": {
+                  "points": 0.0,
+                  "started": false
+                },
+                "13": {
+                  "points": 0.0,
                   "started": false
                 }
               }

@@ -29,7 +29,9 @@ export default async function OddsPage({
 
   const ranked = [...snapshot.teams].sort((a, b) => b.titleOdds - a.titleOdds);
   const favorite = ranked[0];
-  const longshot = ranked[ranked.length - 1];
+  // Eliminated teams carry 0% title odds; the longest shot is the last team still alive.
+  const alive = ranked.filter((t) => t.titleOdds > 0);
+  const longshot = alive[alive.length - 1] ?? ranked[ranked.length - 1];
   const nameOf = (id: string) =>
     teams.find((t) => t.teamId === id)?.teamName ?? id;
 
