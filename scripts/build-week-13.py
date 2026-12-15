@@ -196,6 +196,8 @@ for rank, tid, score, tier, ceiling in BOARD:
         "roster": ROSTERS[tid],
     })
 
+# Corrections Dept., added 2026-12-15 with the Week 14 package.
+out["corrections"] = "The Week 13 IVaafay column said Naafay was 3-1 since posting \"Time to go undefeated from here on out\" on November 11. He was 3-0 at the time, with wins in Weeks 11, 12 and 13. The desk shorted him a win during the only stretch in which the prediction was correct. He lost in Week 14, so the number is right now. The desk regrets the error."
 json.dump(out, open(f"{ROOT}/data/weeks/week-13.json", "w"), indent=2)
 print("odds sum:", round(sum(t["titleOdds"] for t in out["teams"]), 1))
 for t in out["teams"]:

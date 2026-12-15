@@ -51,6 +51,47 @@ export default function MethodologyPage() {
           preseason roster earns some absurd 30% share. The American-style
           odds are a conversion for entertainment. This is not a sportsbook.
         </p>
+        <p>
+          Once the bracket is set (Week 14 on), the odds stop coming from the
+          power score and come from the bracket itself: each team&apos;s
+          chance of winning three straight one-week games against the
+          opponents actually in its path. Eliminated teams show 0% and
+          &quot;OUT.&quot; That is why a team can rank second on the board and
+          fourth in the market. The board rates the roster. The market prices
+          the road.
+        </p>
+      </Section>
+
+      <Section id="bracket" title="Projected Bracket">
+        <p>
+          A player-by-player projection of the playoffs, NFL Weeks 15 through
+          17. For every starter ESPN lists in a playoff lineup we take two
+          numbers from ESPN&apos;s matchup page: his season average and
+          ESPN&apos;s own Week 15 projection. The average is what he has
+          produced. The projection is what his role looks like right now
+          (injuries, a new job, a lost job). We blend the two into a baseline.
+        </p>
+        <p>
+          Then the schedule. For each of the three weeks we look up his NFL
+          opponent and how many fantasy points that defense has allowed to his
+          position this season (CBS Sports, position vs. defense, year to
+          date). A defense that allows 20% more than average moves the
+          projection up 10%; we use half the gap because those numbers are
+          noisy. Kickers and team defenses get the same treatment.
+        </p>
+        <p>
+          Nine starters add up to a team score. The chance of winning a game
+          comes from the projected margin, using the fact that a
+          team&apos;s weekly score swings by about 21 points around its
+          average. Title odds are every possible bracket, weighted by those
+          chances. The picture on the odds page shows the single most likely
+          path, with the favorite advancing each round.
+        </p>
+        <p>
+          What it can&apos;t see: lineup changes after Tuesday, a player ruled
+          out on Friday, or a manager benching the right quarterback. Treat it
+          as a forecast, not a promise.
+        </p>
       </Section>
 
       <Section id="draft-grades" title="Draft Grades">

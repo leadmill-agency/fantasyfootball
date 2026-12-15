@@ -10,6 +10,7 @@ import { publishedDate, signed, weekShort } from "@/lib/format";
 import WeekSelector from "@/components/rankings/WeekSelector";
 import ManagerPortrait from "@/components/teams/ManagerPortrait";
 import OddsChart from "@/components/odds/OddsChart";
+import ProjectedBracket from "@/components/odds/ProjectedBracket";
 
 export const metadata: Metadata = {
   title: "Championship Odds",
@@ -88,6 +89,12 @@ export default async function OddsPage({
           </div>
         </div>
       </div>
+
+      {snapshot.bracket && (
+        <div className="mt-8">
+          <ProjectedBracket bracket={snapshot.bracket} nameOf={nameOf} />
+        </div>
+      )}
 
       <OddsChart
         data={series}

@@ -1,0 +1,43 @@
+{
+  "week": 14,
+  "finalizedAt": "2026-12-15",
+  "source": "ESPN final box scores + standings, retrieved 2026-12-15",
+  "matchups": [
+    {
+      "awayTeamId": "bazan",
+      "homeTeamId": "bizzy",
+      "awayScore": 137.94,
+      "homeScore": 80.8
+    },
+    {
+      "awayTeamId": "team-noor",
+      "homeTeamId": "i-eat-ass",
+      "awayScore": 115.74,
+      "homeScore": 105.64
+    },
+    {
+      "awayTeamId": "deddybaba",
+      "homeTeamId": "gang-green",
+      "awayScore": 84.08,
+      "homeScore": 139.48
+    },
+    {
+      "awayTeamId": "hnfnr-aint-busy",
+      "homeTeamId": "rambam",
+      "awayScore": 130.38,
+      "homeScore": 103.16
+    },
+    {
+      "awayTeamId": "ivaafay",
+      "homeTeamId": "mustafas-magnificent-team",
+      "awayScore": 86.38,
+      "homeScore": 110.82
+    },
+    {
+      "awayTeamId": "team-mbk",
+      "homeTeamId": "chief-sheikh",
+      "awayScore": 95.96,
+      "homeScore": 82.56
+    }
+  ]
+}

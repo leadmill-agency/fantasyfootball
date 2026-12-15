@@ -61,6 +61,10 @@
                 "13": {
                   "points": 20.2,
                   "started": false
+                },
+                "14": {
+                  "points": 28.18,
+                  "started": true
                 }
               }
             }
@@ -116,6 +120,10 @@
                 },
                 "13": {
                   "points": 0.0,
+                  "started": false
+                },
+                "14": {
+                  "points": 6.6,
                   "started": false
                 }
               }
@@ -180,6 +188,10 @@
                 "13": {
                   "points": 0.0,
                   "started": false
+                },
+                "14": {
+                  "points": 21.5,
+                  "started": true
                 }
               }
             },
@@ -225,6 +237,10 @@
                   "started": false
                 },
                 "13": {
+                  "points": 0.0,
+                  "started": false
+                },
+                "14": {
                   "points": 0.0,
                   "started": false
                 }
@@ -319,6 +335,10 @@
                 "13": {
                   "points": 18.4,
                   "started": true
+                },
+                "14": {
+                  "points": 0.0,
+                  "started": false
                 }
               }
             },
@@ -366,6 +386,10 @@
                 "13": {
                   "points": 8.3,
                   "started": true
+                },
+                "14": {
+                  "points": 19.0,
+                  "started": true
                 }
               }
             },
@@ -412,6 +436,10 @@
                 },
                 "13": {
                   "points": 4.5,
+                  "started": true
+                },
+                "14": {
+                  "points": 0.4,
                   "started": true
                 }
               }
@@ -476,6 +504,10 @@
                 "13": {
                   "points": 21.68,
                   "started": true
+                },
+                "14": {
+                  "points": 35.14,
+                  "started": true
                 }
               }
             }
@@ -528,6 +560,10 @@
                 "13": {
                   "points": 29.32,
                   "started": true
+                },
+                "14": {
+                  "points": 19.48,
+                  "started": true
                 }
               }
             },
@@ -574,6 +610,10 @@
                 },
                 "13": {
                   "points": 19.3,
+                  "started": true
+                },
+                "14": {
+                  "points": 7.8,
                   "started": true
                 }
               }
@@ -634,6 +674,10 @@
                 "13": {
                   "points": 9.4,
                   "started": true
+                },
+                "14": {
+                  "points": 0.0,
+                  "started": false
                 }
               }
             }
@@ -682,6 +726,10 @@
                 "13": {
                   "points": 7.4,
                   "started": true
+                },
+                "14": {
+                  "points": 2.3,
+                  "started": true
                 }
               }
             },
@@ -726,7 +774,8 @@
                   "points": 5.9,
                   "started": false
                 }
-              }
+              },
+              "endedWeek": 13
             }
           ]
         }
@@ -764,6 +813,10 @@
                 "13": {
                   "points": 27.7,
                   "started": true
+                },
+                "14": {
+                  "points": 20.2,
+                  "started": true
                 }
               }
             }
@@ -790,6 +843,10 @@
                   "started": false
                 },
                 "13": {
+                  "points": 0.0,
+                  "started": false
+                },
+                "14": {
                   "points": 0.0,
                   "started": false
                 }

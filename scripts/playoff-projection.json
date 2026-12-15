@@ -1,0 +1,1996 @@
+{
+ "asOf": "2026-12-15",
+ "sigma": 30.0,
+ "damp": 0.5,
+ "teams": {
+  "hnfnr-aint-busy": {
+   "seed": 1,
+   "espnWeek15": 126.3,
+   "projected": {
+    "15": 132.5,
+    "16": 125.1,
+    "17": 127.9
+   },
+   "advance": {
+    "semis": 66.4,
+    "final": 43.3,
+    "title": 28.6
+   },
+   "players": [
+    {
+     "player": "Joe Burrow",
+     "position": "QB",
+     "nflTeam": "CIN",
+     "avg": 22.8,
+     "espn15": 21.9,
+     "weeks": {
+      "15": {
+       "opp": "CAR",
+       "factor": 1.028,
+       "points": 22.7
+      },
+      "16": {
+       "opp": "IND",
+       "factor": 1.022,
+       "points": 22.5
+      },
+      "17": {
+       "opp": "BAL",
+       "factor": 1.047,
+       "points": 23.1
+      }
+     }
+    },
+    {
+     "player": "Tony Pollard",
+     "position": "RB",
+     "nflTeam": "TEN",
+     "avg": 14.3,
+     "espn15": 18.5,
+     "weeks": {
+      "15": {
+       "opp": "IND",
+       "factor": 1.022,
+       "points": 16.6
+      },
+      "16": {
+       "opp": "LV",
+       "factor": 1.076,
+       "points": 17.4
+      },
+      "17": {
+       "opp": "PIT",
+       "factor": 0.953,
+       "points": 15.4
+      }
+     }
+    },
+    {
+     "player": "Jonah Coleman",
+     "position": "RB",
+     "nflTeam": "DEN",
+     "avg": 14.1,
+     "espn15": 17.5,
+     "weeks": {
+      "15": {
+       "opp": "LV",
+       "factor": 1.076,
+       "points": 16.3
+      },
+      "16": {
+       "opp": "BUF",
+       "factor": 0.994,
+       "points": 15.1
+      },
+      "17": {
+       "opp": "NE",
+       "factor": 1.006,
+       "points": 15.3
+      }
+     }
+    },
+    {
+     "player": "Jaxon Smith-Njigba",
+     "position": "WR",
+     "nflTeam": "SEA",
+     "avg": 22.3,
+     "espn15": 18.0,
+     "weeks": {
+      "15": {
+       "opp": "PHI",
+       "factor": 1.112,
+       "points": 21.4
+      },
+      "16": {
+       "opp": "LAR",
+       "factor": 0.93,
+       "points": 17.9
+      },
+      "17": {
+       "opp": "CAR",
+       "factor": 1.02,
+       "points": 19.6
+      }
+     }
+    },
+    {
+     "player": "Zay Flowers",
+     "position": "WR",
+     "nflTeam": "BAL",
+     "avg": 13.6,
+     "espn15": 11.0,
+     "weeks": {
+      "15": {
+       "opp": "PIT",
+       "factor": 0.948,
+       "points": 11.9
+      },
+      "16": {
+       "opp": "CLE",
+       "factor": 0.961,
+       "points": 12.1
+      },
+      "17": {
+       "opp": "CIN",
+       "factor": 0.983,
+       "points": 12.4
+      }
+     }
+    },
+    {
+     "player": "Brock Bowers",
+     "position": "TE",
+     "nflTeam": "LV",
+     "avg": 14.6,
+     "espn15": 11.0,
+     "weeks": {
+      "15": {
+       "opp": "DEN",
+       "factor": 1.137,
+       "points": 13.8
+      },
+      "16": {
+       "opp": "TEN",
+       "factor": 0.973,
+       "points": 11.8
+      },
+      "17": {
+       "opp": "ARI",
+       "factor": 1.126,
+       "points": 13.7
+      }
+     }
+    },
+    {
+     "player": "Derrick Henry",
+     "position": "RB",
+     "nflTeam": "BAL",
+     "avg": 14.4,
+     "espn15": 12.2,
+     "weeks": {
+      "15": {
+       "opp": "PIT",
+       "factor": 0.953,
+       "points": 13.0
+      },
+      "16": {
+       "opp": "CLE",
+       "factor": 0.94,
+       "points": 12.8
+      },
+      "17": {
+       "opp": "CIN",
+       "factor": 0.931,
+       "points": 12.7
+      }
+     }
+    },
+    {
+     "player": "Steelers D/ST",
+     "position": "D/ST",
+     "nflTeam": "PIT",
+     "avg": 8.5,
+     "espn15": 7.4,
+     "weeks": {
+      "15": {
+       "opp": "BAL",
+       "factor": 1.015,
+       "points": 8.0
+      },
+      "16": {
+       "opp": "CAR",
+       "factor": 0.905,
+       "points": 7.1
+      },
+      "17": {
+       "opp": "TEN",
+       "factor": 1.021,
+       "points": 8.1
+      }
+     }
+    },
+    {
+     "player": "Jason Myers",
+     "position": "K",
+     "nflTeam": "SEA",
+     "avg": 8.0,
+     "espn15": 8.8,
+     "weeks": {
+      "15": {
+       "opp": "PHI",
+       "factor": 1.112,
+       "points": 8.8
+      },
+      "16": {
+       "opp": "LAR",
+       "factor": 1.056,
+       "points": 8.4
+      },
+      "17": {
+       "opp": "CAR",
+       "factor": 0.955,
+       "points": 7.6
+      }
+     }
+    }
+   ]
+  },
+  "team-noor": {
+   "seed": 8,
+   "espnWeek15": 117.3,
+   "projected": {
+    "15": 119.8,
+    "16": 114.3,
+    "17": 118.0
+   },
+   "advance": {
+    "semis": 33.6,
+    "final": 17.2,
+    "title": 9.2
+   },
+   "players": [
+    {
+     "player": "Josh Allen",
+     "position": "QB",
+     "nflTeam": "BUF",
+     "avg": 22.7,
+     "espn15": 21.5,
+     "weeks": {
+      "15": {
+       "opp": "CHI",
+       "factor": 0.989,
+       "points": 22.0
+      },
+      "16": {
+       "opp": "DEN",
+       "factor": 0.993,
+       "points": 22.1
+      },
+      "17": {
+       "opp": "MIA",
+       "factor": 1.033,
+       "points": 22.9
+      }
+     }
+    },
+    {
+     "player": "Breece Hall",
+     "position": "RB",
+     "nflTeam": "NYJ",
+     "avg": 10.9,
+     "espn15": 12.4,
+     "weeks": {
+      "15": {
+       "opp": "ARI",
+       "factor": 1.054,
+       "points": 11.9
+      },
+      "16": {
+       "opp": "NE",
+       "factor": 1.006,
+       "points": 11.4
+      },
+      "17": {
+       "opp": "MIN",
+       "factor": 0.917,
+       "points": 10.4
+      }
+     }
+    },
+    {
+     "player": "Kyren Williams",
+     "position": "RB",
+     "nflTeam": "LAR",
+     "avg": 12.7,
+     "espn15": 12.9,
+     "weeks": {
+      "15": {
+       "opp": "DAL",
+       "factor": 1.152,
+       "points": 13.8
+      },
+      "16": {
+       "opp": "SEA",
+       "factor": 0.874,
+       "points": 10.4
+      },
+      "17": {
+       "opp": "TB",
+       "factor": 0.91,
+       "points": 10.9
+      }
+     }
+    },
+    {
+     "player": "Ja'Marr Chase",
+     "position": "WR",
+     "nflTeam": "CIN",
+     "avg": 15.7,
+     "espn15": 17.8,
+     "weeks": {
+      "15": {
+       "opp": "CAR",
+       "factor": 1.02,
+       "points": 16.9
+      },
+      "16": {
+       "opp": "IND",
+       "factor": 1.0,
+       "points": 16.6
+      },
+      "17": {
+       "opp": "BAL",
+       "factor": 1.036,
+       "points": 17.2
+      }
+     }
+    },
+    {
+     "player": "Christian Watson",
+     "position": "WR",
+     "nflTeam": "GB",
+     "avg": 15.7,
+     "espn15": 14.0,
+     "weeks": {
+      "15": {
+       "opp": "MIA",
+       "factor": 0.989,
+       "points": 14.8
+      },
+      "16": {
+       "opp": "CHI",
+       "factor": 0.987,
+       "points": 14.7
+      },
+      "17": {
+       "opp": "HOU",
+       "factor": 1.036,
+       "points": 15.5
+      }
+     }
+    },
+    {
+     "player": "George Kittle",
+     "position": "TE",
+     "nflTeam": "SF",
+     "avg": 12.1,
+     "espn15": 11.9,
+     "weeks": {
+      "15": {
+       "opp": "LAC",
+       "factor": 0.921,
+       "points": 11.5
+      },
+      "16": {
+       "opp": "KC",
+       "factor": 1.076,
+       "points": 13.5
+      },
+      "17": {
+       "opp": "PHI",
+       "factor": 0.87,
+       "points": 10.9
+      }
+     }
+    },
+    {
+     "player": "Aaron Jones Sr.",
+     "position": "RB",
+     "nflTeam": "MIN",
+     "avg": 10.3,
+     "espn15": 9.3,
+     "weeks": {
+      "15": {
+       "opp": "DET",
+       "factor": 0.96,
+       "points": 9.6
+      },
+      "16": {
+       "opp": "WSH",
+       "factor": 0.935,
+       "points": 9.3
+      },
+      "17": {
+       "opp": "NYJ",
+       "factor": 1.049,
+       "points": 10.5
+      }
+     }
+    },
+    {
+     "player": "49ers D/ST",
+     "position": "D/ST",
+     "nflTeam": "SF",
+     "avg": 8.8,
+     "espn15": 8.9,
+     "weeks": {
+      "15": {
+       "opp": "LAC",
+       "factor": 1.342,
+       "points": 10.4
+      },
+      "16": {
+       "opp": "KC",
+       "factor": 0.853,
+       "points": 6.6
+      },
+      "17": {
+       "opp": "PHI",
+       "factor": 1.232,
+       "points": 9.5
+      }
+     }
+    },
+    {
+     "player": "Evan McPherson",
+     "position": "K",
+     "nflTeam": "CIN",
+     "avg": 9.5,
+     "espn15": 8.8,
+     "weeks": {
+      "15": {
+       "opp": "CAR",
+       "factor": 0.955,
+       "points": 8.9
+      },
+      "16": {
+       "opp": "IND",
+       "factor": 1.041,
+       "points": 9.7
+      },
+      "17": {
+       "opp": "BAL",
+       "factor": 1.092,
+       "points": 10.2
+      }
+     }
+    }
+   ]
+  },
+  "chief-sheikh": {
+   "seed": 2,
+   "espnWeek15": 127.5,
+   "projected": {
+    "15": 124.6,
+    "16": 128.6,
+    "17": 121.0
+   },
+   "advance": {
+    "semis": 61.4,
+    "final": 49.2,
+    "title": 25.7
+   },
+   "players": [
+    {
+     "player": "Jordan Love",
+     "position": "QB",
+     "nflTeam": "GB",
+     "avg": 19.8,
+     "espn15": 20.3,
+     "weeks": {
+      "15": {
+       "opp": "MIA",
+       "factor": 1.033,
+       "points": 20.4
+      },
+      "16": {
+       "opp": "CHI",
+       "factor": 0.989,
+       "points": 19.5
+      },
+      "17": {
+       "opp": "HOU",
+       "factor": 0.972,
+       "points": 19.2
+      }
+     }
+    },
+    {
+     "player": "Jaylen Warren",
+     "position": "RB",
+     "nflTeam": "PIT",
+     "avg": 12.5,
+     "espn15": 14.3,
+     "weeks": {
+      "15": {
+       "opp": "BAL",
+       "factor": 0.965,
+       "points": 13.2
+      },
+      "16": {
+       "opp": "CAR",
+       "factor": 1.163,
+       "points": 15.9
+      },
+      "17": {
+       "opp": "TEN",
+       "factor": 1.024,
+       "points": 14.0
+      }
+     }
+    },
+    {
+     "player": "Blake Corum",
+     "position": "RB",
+     "nflTeam": "LAR",
+     "avg": 12.3,
+     "espn15": 18.3,
+     "weeks": {
+      "15": {
+       "opp": "DAL",
+       "factor": 1.152,
+       "points": 16.2
+      },
+      "16": {
+       "opp": "SEA",
+       "factor": 0.874,
+       "points": 12.3
+      },
+      "17": {
+       "opp": "TB",
+       "factor": 0.91,
+       "points": 12.8
+      }
+     }
+    },
+    {
+     "player": "Amon-Ra St. Brown",
+     "position": "WR",
+     "nflTeam": "DET",
+     "avg": 16.2,
+     "espn15": 14.0,
+     "weeks": {
+      "15": {
+       "opp": "MIN",
+       "factor": 0.887,
+       "points": 14.2
+      },
+      "16": {
+       "opp": "NYG",
+       "factor": 1.055,
+       "points": 16.9
+      },
+      "17": {
+       "opp": "CHI",
+       "factor": 0.987,
+       "points": 15.8
+      }
+     }
+    },
+    {
+     "player": "Justin Jefferson",
+     "position": "WR",
+     "nflTeam": "MIN",
+     "avg": 13.3,
+     "espn15": 16.6,
+     "weeks": {
+      "15": {
+       "opp": "DET",
+       "factor": 1.004,
+       "points": 15.0
+      },
+      "16": {
+       "opp": "WSH",
+       "factor": 1.022,
+       "points": 15.2
+      },
+      "17": {
+       "opp": "NYJ",
+       "factor": 0.954,
+       "points": 14.2
+      }
+     }
+    },
+    {
+     "player": "Trey McBride",
+     "position": "TE",
+     "nflTeam": "ARI",
+     "avg": 13.1,
+     "espn15": 12.1,
+     "weeks": {
+      "15": {
+       "opp": "NYJ",
+       "factor": 0.988,
+       "points": 12.5
+      },
+      "16": {
+       "opp": "NO",
+       "factor": 1.158,
+       "points": 14.7
+      },
+      "17": {
+       "opp": "LV",
+       "factor": 1.132,
+       "points": 14.3
+      }
+     }
+    },
+    {
+     "player": "Parker Washington",
+     "position": "WR",
+     "nflTeam": "JAX",
+     "avg": 13.4,
+     "espn15": 12.6,
+     "weeks": {
+      "15": {
+       "opp": "HOU",
+       "factor": 1.036,
+       "points": 13.2
+      },
+      "16": {
+       "opp": "DAL",
+       "factor": 1.127,
+       "points": 14.4
+      },
+      "17": {
+       "opp": "WSH",
+       "factor": 1.022,
+       "points": 13.1
+      }
+     }
+    },
+    {
+     "player": "Buccaneers D/ST",
+     "position": "D/ST",
+     "nflTeam": "TB",
+     "avg": 8.3,
+     "espn15": 7.9,
+     "weeks": {
+      "15": {
+       "opp": "NO",
+       "factor": 1.055,
+       "points": 8.3
+      },
+      "16": {
+       "opp": "ATL",
+       "factor": 1.177,
+       "points": 9.3
+      },
+      "17": {
+       "opp": "LAR",
+       "factor": 0.944,
+       "points": 7.5
+      }
+     }
+    },
+    {
+     "player": "Spencer Shrader",
+     "position": "K",
+     "nflTeam": "IND",
+     "avg": 10.3,
+     "espn15": 11.5,
+     "weeks": {
+      "15": {
+       "opp": "TEN",
+       "factor": 1.127,
+       "points": 11.6
+      },
+      "16": {
+       "opp": "CIN",
+       "factor": 1.011,
+       "points": 10.4
+      },
+      "17": {
+       "opp": "CLE",
+       "factor": 0.981,
+       "points": 10.1
+      }
+     }
+    }
+   ]
+  },
+  "bizzy": {
+   "seed": 7,
+   "espnWeek15": 118.0,
+   "projected": {
+    "15": 115.9,
+    "16": 107.9,
+    "17": 113.6
+   },
+   "advance": {
+    "semis": 38.6,
+    "final": 21.9,
+    "title": 9.4
+   },
+   "players": [
+    {
+     "player": "Baker Mayfield",
+     "position": "QB",
+     "nflTeam": "TB",
+     "avg": 13.2,
+     "espn15": 18.0,
+     "weeks": {
+      "15": {
+       "opp": "NO",
+       "factor": 1.051,
+       "points": 15.9
+      },
+      "16": {
+       "opp": "ATL",
+       "factor": 1.028,
+       "points": 15.6
+      },
+      "17": {
+       "opp": "LAR",
+       "factor": 0.93,
+       "points": 14.1
+      }
+     }
+    },
+    {
+     "player": "Kenneth Walker III",
+     "position": "RB",
+     "nflTeam": "KC",
+     "avg": 21.0,
+     "espn15": 21.0,
+     "weeks": {
+      "15": {
+       "opp": "NE",
+       "factor": 1.006,
+       "points": 21.1
+      },
+      "16": {
+       "opp": "SF",
+       "factor": 0.874,
+       "points": 18.3
+      },
+      "17": {
+       "opp": "LAC",
+       "factor": 1.083,
+       "points": 22.7
+      }
+     }
+    },
+    {
+     "player": "Chase Brown",
+     "position": "RB",
+     "nflTeam": "CIN",
+     "avg": 11.0,
+     "espn15": 12.9,
+     "weeks": {
+      "15": {
+       "opp": "CAR",
+       "factor": 1.163,
+       "points": 12.8
+      },
+      "16": {
+       "opp": "IND",
+       "factor": 1.022,
+       "points": 11.3
+      },
+      "17": {
+       "opp": "BAL",
+       "factor": 0.965,
+       "points": 10.7
+      }
+     }
+    },
+    {
+     "player": "Nico Collins",
+     "position": "WR",
+     "nflTeam": "HOU",
+     "avg": 12.6,
+     "espn15": 9.8,
+     "weeks": {
+      "15": {
+       "opp": "JAX",
+       "factor": 1.004,
+       "points": 11.2
+      },
+      "16": {
+       "opp": "PHI",
+       "factor": 1.112,
+       "points": 12.4
+      },
+      "17": {
+       "opp": "GB",
+       "factor": 1.012,
+       "points": 11.3
+      }
+     }
+    },
+    {
+     "player": "CeeDee Lamb",
+     "position": "WR",
+     "nflTeam": "DAL",
+     "avg": 18.7,
+     "espn15": 16.7,
+     "weeks": {
+      "15": {
+       "opp": "LAR",
+       "factor": 0.93,
+       "points": 17.0
+      },
+      "16": {
+       "opp": "JAX",
+       "factor": 1.004,
+       "points": 18.4
+      },
+      "17": {
+       "opp": "NYG",
+       "factor": 1.055,
+       "points": 19.3
+      }
+     }
+    },
+    {
+     "player": "AJ Barner",
+     "position": "TE",
+     "nflTeam": "SEA",
+     "avg": 5.8,
+     "espn15": 7.1,
+     "weeks": {
+      "15": {
+       "opp": "PHI",
+       "factor": 0.87,
+       "points": 6.1
+      },
+      "16": {
+       "opp": "LAR",
+       "factor": 0.839,
+       "points": 5.9
+      },
+      "17": {
+       "opp": "CAR",
+       "factor": 0.988,
+       "points": 6.9
+      }
+     }
+    },
+    {
+     "player": "Deebo Samuel Sr.",
+     "position": "WR",
+     "nflTeam": "SF",
+     "avg": 12.0,
+     "espn15": 12.3,
+     "weeks": {
+      "15": {
+       "opp": "LAC",
+       "factor": 1.032,
+       "points": 12.3
+      },
+      "16": {
+       "opp": "KC",
+       "factor": 0.789,
+       "points": 9.4
+      },
+      "17": {
+       "opp": "PHI",
+       "factor": 1.112,
+       "points": 13.3
+      }
+     }
+    },
+    {
+     "player": "Packers D/ST",
+     "position": "D/ST",
+     "nflTeam": "GB",
+     "avg": 6.4,
+     "espn15": 6.9,
+     "weeks": {
+      "15": {
+       "opp": "MIA",
+       "factor": 1.236,
+       "points": 7.4
+      },
+      "16": {
+       "opp": "CHI",
+       "factor": 0.845,
+       "points": 5.1
+      },
+      "17": {
+       "opp": "HOU",
+       "factor": 0.835,
+       "points": 5.0
+      }
+     }
+    },
+    {
+     "player": "Jason Sanders",
+     "position": "K",
+     "nflTeam": "NYJ",
+     "avg": 10.8,
+     "espn15": 13.2,
+     "weeks": {
+      "15": {
+       "opp": "ARI",
+       "factor": 1.021,
+       "points": 12.1
+      },
+      "16": {
+       "opp": "NE",
+       "factor": 0.965,
+       "points": 11.5
+      },
+      "17": {
+       "opp": "MIN",
+       "factor": 0.869,
+       "points": 10.3
+      }
+     }
+    }
+   ]
+  },
+  "deddybaba": {
+   "seed": 3,
+   "espnWeek15": 101.3,
+   "projected": {
+    "15": 102.5,
+    "16": 95.8,
+    "17": 98.1
+   },
+   "advance": {
+    "semis": 48.7,
+    "final": 10.5,
+    "title": 2.6
+   },
+   "players": [
+    {
+     "player": "Brock Purdy",
+     "position": "QB",
+     "nflTeam": "SF",
+     "avg": 22.8,
+     "espn15": 23.0,
+     "weeks": {
+      "15": {
+       "opp": "LAC",
+       "factor": 1.01,
+       "points": 23.0
+      },
+      "16": {
+       "opp": "KC",
+       "factor": 0.828,
+       "points": 18.9
+      },
+      "17": {
+       "opp": "PHI",
+       "factor": 1.104,
+       "points": 25.2
+      }
+     }
+    },
+    {
+     "player": "RJ Harvey",
+     "position": "RB",
+     "nflTeam": "DEN",
+     "avg": 10.2,
+     "espn15": 10.0,
+     "weeks": {
+      "15": {
+       "opp": "LV",
+       "factor": 1.076,
+       "points": 10.5
+      },
+      "16": {
+       "opp": "BUF",
+       "factor": 0.994,
+       "points": 9.7
+      },
+      "17": {
+       "opp": "NE",
+       "factor": 1.006,
+       "points": 9.8
+      }
+     }
+    },
+    {
+     "player": "Bucky Irving",
+     "position": "RB",
+     "nflTeam": "TB",
+     "avg": 17.0,
+     "espn15": 20.4,
+     "weeks": {
+      "15": {
+       "opp": "NO",
+       "factor": 1.156,
+       "points": 20.0
+      },
+      "16": {
+       "opp": "ATL",
+       "factor": 1.142,
+       "points": 19.8
+      },
+      "17": {
+       "opp": "LAR",
+       "factor": 0.899,
+       "points": 15.6
+      }
+     }
+    },
+    {
+     "player": "Rashee Rice",
+     "position": "WR",
+     "nflTeam": "KC",
+     "avg": 7.9,
+     "espn15": 7.7,
+     "weeks": {
+      "15": {
+       "opp": "NE",
+       "factor": 1.09,
+       "points": 8.2
+      },
+      "16": {
+       "opp": "SF",
+       "factor": 1.0,
+       "points": 7.5
+      },
+      "17": {
+       "opp": "LAC",
+       "factor": 1.032,
+       "points": 7.7
+      }
+     }
+    },
+    {
+     "player": "Josh Downs",
+     "position": "WR",
+     "nflTeam": "KC",
+     "avg": 6.9,
+     "espn15": 8.1,
+     "weeks": {
+      "15": {
+       "opp": "NE",
+       "factor": 1.09,
+       "points": 7.8
+      },
+      "16": {
+       "opp": "SF",
+       "factor": 1.0,
+       "points": 7.2
+      },
+      "17": {
+       "opp": "LAC",
+       "factor": 1.032,
+       "points": 7.4
+      }
+     }
+    },
+    {
+     "player": "Dalton Schultz",
+     "position": "TE",
+     "nflTeam": "HOU",
+     "avg": 6.1,
+     "espn15": 4.6,
+     "weeks": {
+      "15": {
+       "opp": "JAX",
+       "factor": 0.855,
+       "points": 4.9
+      },
+      "16": {
+       "opp": "PHI",
+       "factor": 0.87,
+       "points": 5.0
+      },
+      "17": {
+       "opp": "GB",
+       "factor": 0.824,
+       "points": 4.7
+      }
+     }
+    },
+    {
+     "player": "Pat Bryant",
+     "position": "WR",
+     "nflTeam": "DEN",
+     "avg": 10.6,
+     "espn15": 9.7,
+     "weeks": {
+      "15": {
+       "opp": "LV",
+       "factor": 1.086,
+       "points": 10.6
+      },
+      "16": {
+       "opp": "BUF",
+       "factor": 1.016,
+       "points": 9.9
+      },
+      "17": {
+       "opp": "NE",
+       "factor": 1.09,
+       "points": 10.6
+      }
+     }
+    },
+    {
+     "player": "Broncos D/ST",
+     "position": "D/ST",
+     "nflTeam": "DEN",
+     "avg": 6.8,
+     "espn15": 7.6,
+     "weeks": {
+      "15": {
+       "opp": "LV",
+       "factor": 1.001,
+       "points": 7.2
+      },
+      "16": {
+       "opp": "BUF",
+       "factor": 0.811,
+       "points": 5.8
+      },
+      "17": {
+       "opp": "NE",
+       "factor": 1.017,
+       "points": 7.3
+      }
+     }
+    },
+    {
+     "player": "Ka'imi Fairbairn",
+     "position": "K",
+     "nflTeam": "HOU",
+     "avg": 10.8,
+     "espn15": 10.3,
+     "weeks": {
+      "15": {
+       "opp": "JAX",
+       "factor": 0.96,
+       "points": 10.3
+      },
+      "16": {
+       "opp": "PHI",
+       "factor": 1.112,
+       "points": 12.0
+      },
+      "17": {
+       "opp": "GB",
+       "factor": 0.91,
+       "points": 9.8
+      }
+     }
+    }
+   ]
+  },
+  "rambam": {
+   "seed": 6,
+   "espnWeek15": 106.3,
+   "projected": {
+    "15": 103.5,
+    "16": 109.0,
+    "17": 110.5
+   },
+   "advance": {
+    "semis": 51.3,
+    "final": 18.3,
+    "title": 7.1
+   },
+   "players": [
+    {
+     "player": "C.J. Stroud",
+     "position": "QB",
+     "nflTeam": "HOU",
+     "avg": 19.6,
+     "espn15": 15.3,
+     "weeks": {
+      "15": {
+       "opp": "JAX",
+       "factor": 0.938,
+       "points": 16.8
+      },
+      "16": {
+       "opp": "PHI",
+       "factor": 1.104,
+       "points": 19.8
+      },
+      "17": {
+       "opp": "GB",
+       "factor": 0.949,
+       "points": 17.0
+      }
+     }
+    },
+    {
+     "player": "Travis Etienne Jr.",
+     "position": "RB",
+     "nflTeam": "NO",
+     "avg": 9.2,
+     "espn15": 11.5,
+     "weeks": {
+      "15": {
+       "opp": "TB",
+       "factor": 0.91,
+       "points": 9.9
+      },
+      "16": {
+       "opp": "ARI",
+       "factor": 1.054,
+       "points": 11.5
+      },
+      "17": {
+       "opp": "ATL",
+       "factor": 1.142,
+       "points": 12.5
+      }
+     }
+    },
+    {
+     "player": "Jonathan Taylor",
+     "position": "RB",
+     "nflTeam": "IND",
+     "avg": 16.1,
+     "espn15": 18.1,
+     "weeks": {
+      "15": {
+       "opp": "TEN",
+       "factor": 1.024,
+       "points": 17.3
+      },
+      "16": {
+       "opp": "CIN",
+       "factor": 0.931,
+       "points": 15.7
+      },
+      "17": {
+       "opp": "CLE",
+       "factor": 0.94,
+       "points": 15.9
+      }
+     }
+    },
+    {
+     "player": "Rome Odunze",
+     "position": "WR",
+     "nflTeam": "CHI",
+     "avg": 10.7,
+     "espn15": 10.8,
+     "weeks": {
+      "15": {
+       "opp": "BUF",
+       "factor": 1.016,
+       "points": 10.8
+      },
+      "16": {
+       "opp": "GB",
+       "factor": 1.012,
+       "points": 10.8
+      },
+      "17": {
+       "opp": "DET",
+       "factor": 1.004,
+       "points": 10.7
+      }
+     }
+    },
+    {
+     "player": "Matthew Golden",
+     "position": "WR",
+     "nflTeam": "GB",
+     "avg": 15.2,
+     "espn15": 15.4,
+     "weeks": {
+      "15": {
+       "opp": "MIA",
+       "factor": 0.989,
+       "points": 15.2
+      },
+      "16": {
+       "opp": "CHI",
+       "factor": 0.987,
+       "points": 15.2
+      },
+      "17": {
+       "opp": "HOU",
+       "factor": 1.036,
+       "points": 15.9
+      }
+     }
+    },
+    {
+     "player": "Tyler Warren",
+     "position": "TE",
+     "nflTeam": "IND",
+     "avg": 7.6,
+     "espn15": 8.2,
+     "weeks": {
+      "15": {
+       "opp": "TEN",
+       "factor": 0.973,
+       "points": 7.8
+      },
+      "16": {
+       "opp": "CIN",
+       "factor": 1.08,
+       "points": 8.7
+      },
+      "17": {
+       "opp": "CLE",
+       "factor": 1.07,
+       "points": 8.6
+      }
+     }
+    },
+    {
+     "player": "Emeka Egbuka",
+     "position": "WR",
+     "nflTeam": "TB",
+     "avg": 8.8,
+     "espn15": 10.0,
+     "weeks": {
+      "15": {
+       "opp": "NO",
+       "factor": 0.977,
+       "points": 9.3
+      },
+      "16": {
+       "opp": "ATL",
+       "factor": 1.006,
+       "points": 9.6
+      },
+      "17": {
+       "opp": "LAR",
+       "factor": 0.93,
+       "points": 8.9
+      }
+     }
+    },
+    {
+     "player": "Browns D/ST",
+     "position": "D/ST",
+     "nflTeam": "CLE",
+     "avg": 6.5,
+     "espn15": 7.5,
+     "weeks": {
+      "15": {
+       "opp": "NYG",
+       "factor": 1.007,
+       "points": 7.0
+      },
+      "16": {
+       "opp": "BAL",
+       "factor": 1.015,
+       "points": 7.1
+      },
+      "17": {
+       "opp": "IND",
+       "factor": 1.349,
+       "points": 9.4
+      }
+     }
+    },
+    {
+     "player": "Tyler Bass",
+     "position": "K",
+     "nflTeam": "BUF",
+     "avg": 10.5,
+     "espn15": 9.5,
+     "weeks": {
+      "15": {
+       "opp": "CHI",
+       "factor": 0.894,
+       "points": 9.4
+      },
+      "16": {
+       "opp": "DEN",
+       "factor": 1.001,
+       "points": 10.6
+      },
+      "17": {
+       "opp": "MIA",
+       "factor": 1.102,
+       "points": 11.6
+      }
+     }
+    }
+   ]
+  },
+  "team-mbk": {
+   "seed": 4,
+   "espnWeek15": 116.3,
+   "projected": {
+    "15": 117.6,
+    "16": 114.6,
+    "17": 113.5
+   },
+   "advance": {
+    "semis": 57.3,
+    "final": 23.5,
+    "title": 11.3
+   },
+   "players": [
+    {
+     "player": "Bo Nix",
+     "position": "QB",
+     "nflTeam": "DEN",
+     "avg": 14.1,
+     "espn15": 18.9,
+     "weeks": {
+      "15": {
+       "opp": "LV",
+       "factor": 1.106,
+       "points": 17.2
+      },
+      "16": {
+       "opp": "BUF",
+       "factor": 0.98,
+       "points": 15.3
+      },
+      "17": {
+       "opp": "NE",
+       "factor": 0.976,
+       "points": 15.2
+      }
+     }
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "position": "RB",
+     "nflTeam": "DET",
+     "avg": 27.1,
+     "espn15": 19.9,
+     "weeks": {
+      "15": {
+       "opp": "MIN",
+       "factor": 0.917,
+       "points": 22.4
+      },
+      "16": {
+       "opp": "NYG",
+       "factor": 0.967,
+       "points": 23.6
+      },
+      "17": {
+       "opp": "CHI",
+       "factor": 0.981,
+       "points": 23.9
+      }
+     }
+    },
+    {
+     "player": "Josh Jacobs",
+     "position": "RB",
+     "nflTeam": "GB",
+     "avg": 12.8,
+     "espn15": 16.1,
+     "weeks": {
+      "15": {
+       "opp": "MIA",
+       "factor": 1.086,
+       "points": 15.0
+      },
+      "16": {
+       "opp": "CHI",
+       "factor": 0.981,
+       "points": 13.5
+      },
+      "17": {
+       "opp": "HOU",
+       "factor": 0.967,
+       "points": 13.4
+      }
+     }
+    },
+    {
+     "player": "Drake London",
+     "position": "WR",
+     "nflTeam": "ATL",
+     "avg": 13.0,
+     "espn15": 12.2,
+     "weeks": {
+      "15": {
+       "opp": "WSH",
+       "factor": 1.022,
+       "points": 12.7
+      },
+      "16": {
+       "opp": "TB",
+       "factor": 0.994,
+       "points": 12.4
+      },
+      "17": {
+       "opp": "NO",
+       "factor": 0.977,
+       "points": 12.2
+      }
+     }
+    },
+    {
+     "player": "Tee Higgins",
+     "position": "WR",
+     "nflTeam": "CIN",
+     "avg": 14.8,
+     "espn15": 12.3,
+     "weeks": {
+      "15": {
+       "opp": "CAR",
+       "factor": 1.02,
+       "points": 13.7
+      },
+      "16": {
+       "opp": "IND",
+       "factor": 1.0,
+       "points": 13.4
+      },
+      "17": {
+       "opp": "BAL",
+       "factor": 1.036,
+       "points": 13.9
+      }
+     }
+    },
+    {
+     "player": "Sam LaPorta",
+     "position": "TE",
+     "nflTeam": "DET",
+     "avg": 8.1,
+     "espn15": 7.7,
+     "weeks": {
+      "15": {
+       "opp": "MIN",
+       "factor": 0.88,
+       "points": 7.4
+      },
+      "16": {
+       "opp": "NYG",
+       "factor": 0.931,
+       "points": 7.8
+      },
+      "17": {
+       "opp": "CHI",
+       "factor": 0.891,
+       "points": 7.5
+      }
+     }
+    },
+    {
+     "player": "KC Concepcion",
+     "position": "WR",
+     "nflTeam": "CLE",
+     "avg": 9.0,
+     "espn15": 9.7,
+     "weeks": {
+      "15": {
+       "opp": "NYG",
+       "factor": 1.055,
+       "points": 9.6
+      },
+      "16": {
+       "opp": "BAL",
+       "factor": 1.036,
+       "points": 9.4
+      },
+      "17": {
+       "opp": "IND",
+       "factor": 1.0,
+       "points": 9.1
+      }
+     }
+    },
+    {
+     "player": "Seahawks D/ST",
+     "position": "D/ST",
+     "nflTeam": "SEA",
+     "avg": 9.4,
+     "espn15": 9.3,
+     "weeks": {
+      "15": {
+       "opp": "PHI",
+       "factor": 1.232,
+       "points": 10.4
+      },
+      "16": {
+       "opp": "LAR",
+       "factor": 0.944,
+       "points": 8.0
+      },
+      "17": {
+       "opp": "CAR",
+       "factor": 0.905,
+       "points": 7.7
+      }
+     }
+    },
+    {
+     "player": "Will Reichard",
+     "position": "K",
+     "nflTeam": "MIN",
+     "avg": 9.8,
+     "espn15": 10.2,
+     "weeks": {
+      "15": {
+       "opp": "DET",
+       "factor": 0.829,
+       "points": 9.2
+      },
+      "16": {
+       "opp": "WSH",
+       "factor": 1.016,
+       "points": 11.2
+      },
+      "17": {
+       "opp": "NYJ",
+       "factor": 0.955,
+       "points": 10.6
+      }
+     }
+    }
+   ]
+  },
+  "gang-green": {
+   "seed": 5,
+   "espnWeek15": 111.1,
+   "projected": {
+    "15": 112.1,
+    "16": 111.8,
+    "17": 105.4
+   },
+   "advance": {
+    "semis": 42.7,
+    "final": 16.0,
+    "title": 6.0
+   },
+   "players": [
+    {
+     "player": "Bryce Young",
+     "position": "QB",
+     "nflTeam": "CAR",
+     "avg": 18.4,
+     "espn15": 17.0,
+     "weeks": {
+      "15": {
+       "opp": "CIN",
+       "factor": 1.006,
+       "points": 17.8
+      },
+      "16": {
+       "opp": "PIT",
+       "factor": 0.868,
+       "points": 15.3
+      },
+      "17": {
+       "opp": "SEA",
+       "factor": 0.807,
+       "points": 14.2
+      }
+     }
+    },
+    {
+     "player": "Ashton Jeanty",
+     "position": "RB",
+     "nflTeam": "LV",
+     "avg": 13.5,
+     "espn15": 13.2,
+     "weeks": {
+      "15": {
+       "opp": "DEN",
+       "factor": 0.99,
+       "points": 13.3
+      },
+      "16": {
+       "opp": "TEN",
+       "factor": 1.024,
+       "points": 13.7
+      },
+      "17": {
+       "opp": "ARI",
+       "factor": 1.054,
+       "points": 14.1
+      }
+     }
+    },
+    {
+     "player": "Chuba Hubbard",
+     "position": "RB",
+     "nflTeam": "CAR",
+     "avg": 21.8,
+     "espn15": 20.5,
+     "weeks": {
+      "15": {
+       "opp": "CIN",
+       "factor": 0.931,
+       "points": 20.4
+      },
+      "16": {
+       "opp": "PIT",
+       "factor": 0.953,
+       "points": 20.9
+      },
+      "17": {
+       "opp": "SEA",
+       "factor": 0.874,
+       "points": 19.1
+      }
+     }
+    },
+    {
+     "player": "Garrett Wilson",
+     "position": "WR",
+     "nflTeam": "NYJ",
+     "avg": 10.5,
+     "espn15": 11.0,
+     "weeks": {
+      "15": {
+       "opp": "ARI",
+       "factor": 1.032,
+       "points": 10.9
+      },
+      "16": {
+       "opp": "NE",
+       "factor": 1.09,
+       "points": 11.5
+      },
+      "17": {
+       "opp": "MIN",
+       "factor": 0.887,
+       "points": 9.4
+      }
+     }
+    },
+    {
+     "player": "Tetairoa McMillan",
+     "position": "WR",
+     "nflTeam": "CAR",
+     "avg": 13.0,
+     "espn15": 12.2,
+     "weeks": {
+      "15": {
+       "opp": "CIN",
+       "factor": 0.983,
+       "points": 12.5
+      },
+      "16": {
+       "opp": "PIT",
+       "factor": 0.948,
+       "points": 12.0
+      },
+      "17": {
+       "opp": "SEA",
+       "factor": 0.817,
+       "points": 10.4
+      }
+     }
+    },
+    {
+     "player": "Harold Fannin Jr.",
+     "position": "TE",
+     "nflTeam": "CLE",
+     "avg": 9.7,
+     "espn15": 9.3,
+     "weeks": {
+      "15": {
+       "opp": "NYG",
+       "factor": 0.931,
+       "points": 9.2
+      },
+      "16": {
+       "opp": "BAL",
+       "factor": 1.111,
+       "points": 10.9
+      },
+      "17": {
+       "opp": "IND",
+       "factor": 1.014,
+       "points": 10.0
+      }
+     }
+    },
+    {
+     "player": "Luther Burden III",
+     "position": "WR",
+     "nflTeam": "CHI",
+     "avg": 10.7,
+     "espn15": 10.1,
+     "weeks": {
+      "15": {
+       "opp": "BUF",
+       "factor": 1.016,
+       "points": 10.5
+      },
+      "16": {
+       "opp": "GB",
+       "factor": 1.012,
+       "points": 10.4
+      },
+      "17": {
+       "opp": "DET",
+       "factor": 1.004,
+       "points": 10.4
+      }
+     }
+    },
+    {
+     "player": "Jets D/ST",
+     "position": "D/ST",
+     "nflTeam": "NYJ",
+     "avg": 5.3,
+     "espn15": 7.6,
+     "weeks": {
+      "15": {
+       "opp": "ARI",
+       "factor": 1.177,
+       "points": 6.9
+      },
+      "16": {
+       "opp": "NE",
+       "factor": 1.017,
+       "points": 6.0
+      },
+      "17": {
+       "opp": "MIN",
+       "factor": 1.254,
+       "points": 7.4
+      }
+     }
+    },
+    {
+     "player": "Cam Little",
+     "position": "K",
+     "nflTeam": "JAX",
+     "avg": 10.6,
+     "espn15": 10.2,
+     "weeks": {
+      "15": {
+       "opp": "HOU",
+       "factor": 1.036,
+       "points": 10.6
+      },
+      "16": {
+       "opp": "DAL",
+       "factor": 1.082,
+       "points": 11.1
+      },
+      "17": {
+       "opp": "WSH",
+       "factor": 1.016,
+       "points": 10.4
+      }
+     }
+    }
+   ]
+  }
+ },
+ "rounds": [
+  {
+   "name": "Round 1",
+   "nflWeek": 15,
+   "games": [
+    {
+     "week": 15,
+     "a": {
+      "teamId": "hnfnr-aint-busy",
+      "seed": 1,
+      "projected": 132.5,
+      "winProb": 66.4
+     },
+     "b": {
+      "teamId": "team-noor",
+      "seed": 8,
+      "projected": 119.8,
+      "winProb": 33.6
+     },
+     "pick": "hnfnr-aint-busy"
+    },
+    {
+     "week": 15,
+     "a": {
+      "teamId": "team-mbk",
+      "seed": 4,
+      "projected": 117.6,
+      "winProb": 57.3
+     },
+     "b": {
+      "teamId": "gang-green",
+      "seed": 5,
+      "projected": 112.1,
+      "winProb": 42.7
+     },
+     "pick": "team-mbk"
+    },
+    {
+     "week": 15,
+     "a": {
+      "teamId": "chief-sheikh",
+      "seed": 2,
+      "projected": 124.6,
+      "winProb": 61.4
+     },
+     "b": {
+      "teamId": "bizzy",
+      "seed": 7,
+      "projected": 115.9,
+      "winProb": 38.6
+     },
+     "pick": "chief-sheikh"
+    },
+    {
+     "week": 15,
+     "a": {
+      "teamId": "deddybaba",
+      "seed": 3,
+      "projected": 102.5,
+      "winProb": 48.7
+     },
+     "b": {
+      "teamId": "rambam",
+      "seed": 6,
+      "projected": 103.5,
+      "winProb": 51.3
+     },
+     "pick": "rambam"
+    }
+   ]
+  },
+  {
+   "name": "Semifinals",
+   "nflWeek": 16,
+   "games": [
+    {
+     "week": 16,
+     "a": {
+      "teamId": "hnfnr-aint-busy",
+      "seed": 1,
+      "projected": 125.1,
+      "winProb": 63.7
+     },
+     "b": {
+      "teamId": "team-mbk",
+      "seed": 4,
+      "projected": 114.6,
+      "winProb": 36.3
+     },
+     "pick": "hnfnr-aint-busy"
+    },
+    {
+     "week": 16,
+     "a": {
+      "teamId": "chief-sheikh",
+      "seed": 2,
+      "projected": 128.6,
+      "winProb": 74.3
+     },
+     "b": {
+      "teamId": "rambam",
+      "seed": 6,
+      "projected": 109.0,
+      "winProb": 25.7
+     },
+     "pick": "chief-sheikh"
+    }
+   ]
+  },
+  {
+   "name": "Championship",
+   "nflWeek": 17,
+   "games": [
+    {
+     "week": 17,
+     "a": {
+      "teamId": "hnfnr-aint-busy",
+      "seed": 1,
+      "projected": 127.9,
+      "winProb": 59.1
+     },
+     "b": {
+      "teamId": "chief-sheikh",
+      "seed": 2,
+      "projected": 121.0,
+      "winProb": 40.9
+     },
+     "pick": "hnfnr-aint-busy"
+    }
+   ]
+  }
+ ],
+ "champion": "hnfnr-aint-busy"
+}

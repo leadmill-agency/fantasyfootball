@@ -43,11 +43,45 @@ export const WeeklyTeamSnapshotSchema = z.object({
   rosterNote: z.string().optional(),
 });
 
+const BracketSideSchema = z.object({
+  teamId: z.string(),
+  seed: z.number(),
+  projected: z.number(),
+  winProb: z.number(),
+});
+
+/** Projected playoff bracket, built by scripts/project-playoffs.py. */
+export const BracketSchema = z.object({
+  asOf: z.string(),
+  rounds: z.array(
+    z.object({
+      name: z.string(),
+      nflWeek: z.number(),
+      games: z.array(
+        z.object({
+          week: z.number(),
+          a: BracketSideSchema,
+          b: BracketSideSchema,
+          pick: z.string(),
+        }),
+      ),
+    }),
+  ),
+  champion: z.string(),
+  /** Percent chance each playoff team reaches the semifinals, the final, and wins it. */
+  advance: z.record(
+    z.string(),
+    z.object({ semis: z.number(), final: z.number(), title: z.number() }),
+  ),
+});
+export type Bracket = z.infer<typeof BracketSchema>;
+
 export const WeeklySnapshotSchema = z.object({
   week: z.union([z.number(), z.literal("preseason")]),
   publishedAt: z.string(),
   deck: z.string(),
   corrections: z.string().optional(),
+  bracket: BracketSchema.optional(),
   teams: z.array(WeeklyTeamSnapshotSchema),
 });
 
