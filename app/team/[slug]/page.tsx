@@ -13,6 +13,7 @@ import {
 import { formatRecord, weekLabel } from "@/lib/format";
 import Movement from "@/components/rankings/Movement";
 import ManagerPortrait from "@/components/teams/ManagerPortrait";
+import RichText from "@/components/RichText";
 
 export function generateStaticParams() {
   return getTeams().map((t) => ({ slug: t.teamId }));
@@ -133,7 +134,9 @@ export default async function TeamPage({
               </h3>
               <div className="prose-editorial text-[16px] max-w-[680px]">
                 {snapshot.analysis.split("\n\n").map((p, i) => (
-                  <p key={i}>{p}</p>
+                  <p key={i}>
+                    <RichText text={p} />
+                  </p>
                 ))}
               </div>
             </article>

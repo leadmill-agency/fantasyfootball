@@ -176,7 +176,7 @@ bracket = {
     "asOf": projection["asOf"],
     "rounds": projection["rounds"],
     "champion": projection["champion"],
-    "advance": {t: {**projection["teams"][t]["advance"], "title": odds[t]} for t in PLAYOFF},
+    "advance": {t: {**projection["teams"][t]["advance"], "title": odds[t]} for t in sorted(PLAYOFF, key=lambda t: projection["teams"][t]["seed"])},
 }
 
 def american(p):

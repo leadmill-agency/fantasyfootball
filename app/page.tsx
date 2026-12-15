@@ -10,6 +10,7 @@ import { publishedDate, weekLabel } from "@/lib/format";
 import { getWeeklyScores } from "@/lib/realStandings";
 import WeekSelector from "@/components/rankings/WeekSelector";
 import RankingsExplorer from "@/components/rankings/RankingsExplorer";
+import RichText from "@/components/RichText";
 
 export async function generateMetadata({
   searchParams,
@@ -116,9 +117,16 @@ export default async function PowerRankingsPage({
             )}
           </h1>
           {snapshot.deck && (
-            <p className="font-condensed font-medium mt-5 text-xl sm:text-2xl text-ink-soft max-w-[680px] leading-snug">
-              {snapshot.deck}
-            </p>
+            <div className="mt-5 space-y-4 max-w-[680px]">
+              {snapshot.deck.split(/\n\s*\n/).map((para, i) => (
+                <p
+                  key={i}
+                  className="font-condensed font-medium text-xl sm:text-2xl text-ink-soft leading-snug"
+                >
+                  <RichText text={para} />
+                </p>
+              ))}
+            </div>
           )}
           <p className="font-data text-xs text-ink-faint mt-4">
             Updated {publishedDate(snapshot.publishedAt)}

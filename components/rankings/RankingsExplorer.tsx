@@ -6,6 +6,7 @@ import type { WeeklyTeamSnapshot } from "@/lib/schemas";
 import Movement from "./Movement";
 import ManagerPortrait from "@/components/teams/ManagerPortrait";
 import { formatRecord, signed } from "@/lib/format";
+import RichText from "@/components/RichText";
 
 type TeamMeta = { teamId: string; teamName: string; manager: string };
 type Mode = "skim" | "deep";
@@ -189,7 +190,9 @@ function Expansion({
       </h3>
       <div className="prose-editorial">
         {t.analysis.split("\n\n").map((p, i) => (
-          <p key={i}>{p}</p>
+          <p key={i}>
+            <RichText text={p} />
+          </p>
         ))}
       </div>
 
