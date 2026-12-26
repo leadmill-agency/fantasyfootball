@@ -26,6 +26,7 @@ export const WeeklyTeamSnapshotSchema = z.object({
   pointsFor: z.number().optional(),
   headline: z.string(),
   verdict: z.string(),
+  /** Empty in playoff weeks, when the long write-ups move to the playoff column. */
   analysis: z.string(),
   stockUp: z.string().optional(),
   stockDown: z.string().optional(),
@@ -53,6 +54,8 @@ const BracketSideSchema = z.object({
 /** Projected playoff bracket, built by scripts/project-playoffs.py. */
 export const BracketSchema = z.object({
   asOf: z.string(),
+  /** Replaces the default explainer under the bracket title. */
+  note: z.string().optional(),
   rounds: z.array(
     z.object({
       name: z.string(),
@@ -63,6 +66,10 @@ export const BracketSchema = z.object({
           a: BracketSideSchema,
           b: BracketSideSchema,
           pick: z.string(),
+          /** Final score once played. projected/winProb/pick stay as published. */
+          result: z
+            .object({ aScore: z.number(), bScore: z.number(), winner: z.string() })
+            .optional(),
         }),
       ),
     }),
@@ -76,12 +83,51 @@ export const BracketSchema = z.object({
 });
 export type Bracket = z.infer<typeof BracketSchema>;
 
+export const PlayoffRoundSchema = z.object({
+  round: z.number(),
+  name: z.string(),
+  nflWeek: z.number(),
+  finalizedAt: z.string(),
+  source: z.string(),
+  games: z.array(
+    z.object({
+      bracket: z.enum(["winners", "consolation"]),
+      aTeamId: z.string(),
+      bTeamId: z.string(),
+      aScore: z.number(),
+      bScore: z.number(),
+    }),
+  ),
+});
+export type PlayoffRound = z.infer<typeof PlayoffRoundSchema>;
+
+/**
+ * The playoff column: one written piece per round that leads the homepage.
+ * Scores, picks and projections are read from the snapshot's bracket.
+ */
+export const PlayoffColumnSchema = z.object({
+  headline: z.string(),
+  gamesTitle: z.string(),
+  games: z.array(
+    z.object({ teamIds: z.tuple([z.string(), z.string()]), title: z.string(), body: z.string() }),
+  ),
+  previewTitle: z.string(),
+  preview: z.array(
+    z.object({ teamIds: z.tuple([z.string(), z.string()]), title: z.string(), body: z.string() }),
+  ),
+  closing: z.object({ title: z.string(), body: z.string() }),
+  outTitle: z.string(),
+  out: z.array(z.object({ teamId: z.string(), line: z.string() })),
+});
+export type PlayoffColumn = z.infer<typeof PlayoffColumnSchema>;
+
 export const WeeklySnapshotSchema = z.object({
   week: z.union([z.number(), z.literal("preseason")]),
   publishedAt: z.string(),
   deck: z.string(),
   corrections: z.string().optional(),
   bracket: BracketSchema.optional(),
+  playoffColumn: PlayoffColumnSchema.optional(),
   teams: z.array(WeeklyTeamSnapshotSchema),
 });
 

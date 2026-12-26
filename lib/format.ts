@@ -1,6 +1,24 @@
 import type { WeekId } from "./schemas";
 
+/** NFL Weeks 15–17 are the league's playoffs. */
+const PLAYOFF_LABELS: Record<number, { long: string; short: string }> = {
+  15: { long: "Playoffs: Round 1", short: "Round 1" },
+  16: { long: "Playoffs: Semifinals", short: "Semis" },
+  17: { long: "Playoffs: Championship", short: "Final" },
+};
+
+export function isPlayoffWeek(week: WeekId): boolean {
+  return week !== "preseason" && week in PLAYOFF_LABELS;
+}
+
+/** Week-selector tab text. */
+export function weekTab(week: WeekId): string {
+  if (week === "preseason") return "Preseason";
+  return PLAYOFF_LABELS[week]?.short ?? `W${week}`;
+}
+
 export function weekLabel(week: WeekId): string {
+  if (week !== "preseason" && PLAYOFF_LABELS[week]) return PLAYOFF_LABELS[week].long;
   return week === "preseason" ? "Preseason" : `Week ${week}`;
 }
 

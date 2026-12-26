@@ -143,7 +143,7 @@ export default function RankingsExplorer({
                       aria-expanded={false}
                       className="font-condensed font-bold uppercase tracking-[0.06em] text-sm text-accent mt-3 hover:underline underline-offset-4"
                     >
-                      Read the column ↓
+                      {t.analysis ? "Read the column ↓" : "Why they moved ↓"}
                     </button>
                   )}
                 </div>
@@ -188,13 +188,15 @@ function Expansion({
       <h3 className="font-display text-xl sm:text-2xl text-accent mb-3">
         {t.headline}
       </h3>
-      <div className="prose-editorial">
-        {t.analysis.split("\n\n").map((p, i) => (
-          <p key={i}>
-            <RichText text={p} />
-          </p>
-        ))}
-      </div>
+      {t.analysis && (
+        <div className="prose-editorial">
+          {t.analysis.split("\n\n").map((p, i) => (
+            <p key={i}>
+              <RichText text={p} />
+            </p>
+          ))}
+        </div>
+      )}
 
       {t.movementReasons && t.movementReasons.length > 0 && (
         <div className="mt-6 border-t border-rule pt-4">
@@ -219,7 +221,7 @@ function Expansion({
       <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3 border-t border-rule pt-4">
         <Metric label="Power score" value={String(t.powerScore)} />
         <Metric label="Title odds" value={`${t.titleOdds}%`} />
-        <Metric label="Playoff odds" value={`${t.playoffOdds}%`} />
+        {t.analysis && <Metric label="Playoff odds" value={`${t.playoffOdds}%`} />}
         <Metric label="Draft grade" value={t.draftGrade} />
         {t.ceilingRank && <Metric label="Ceiling rank" value={`#${t.ceilingRank}`} />}
         {t.archetype && <Metric label="Archetype" value={t.archetype} />}

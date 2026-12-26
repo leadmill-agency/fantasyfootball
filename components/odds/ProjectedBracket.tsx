@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Bracket } from "@/lib/schemas";
+import PickGrade from "./PickGrade";
 
 type Side = Bracket["rounds"][number]["games"][number]["a"];
 
@@ -7,10 +8,14 @@ function Row({
   side,
   picked,
   name,
+  score,
 }: {
   side: Side;
+  /** Highlighted side: our pick, or the winner once the game is final. */
   picked: boolean;
   name: string;
+  /** Final score. When set, the row shows it in place of the projection. */
+  score?: number;
 }) {
   return (
     <div
@@ -28,14 +33,14 @@ function Row({
         {name}
       </Link>
       <span className="font-data text-sm tabular-nums">
-        {side.projected.toFixed(1)}
+        {score !== undefined ? score.toFixed(2) : side.projected.toFixed(1)}
       </span>
       <span
         className={`font-data text-xs tabular-nums text-right ${
           picked ? "text-accent font-semibold" : ""
         }`}
       >
-        {Math.round(side.winProb)}%
+        {score !== undefined ? (picked ? "WON" : "") : `${Math.round(side.winProb)}%`}
       </span>
     </div>
   );
@@ -48,9 +53,10 @@ export default function ProjectedBracket({
   bracket: Bracket;
   nameOf: (teamId: string) => string;
 }) {
-  const playoffTeams = Object.entries(bracket.advance).sort(
-    (x, y) => y[1].title - x[1].title,
-  );
+  const playoffTeams = Object.entries(bracket.advance)
+    .filter(([, a]) => a.title > 0)
+    .sort((x, y) => y[1].title - x[1].title);
+  const roundOneDone = bracket.rounds[0].games.every((g) => g.result);
   return (
     <section className="mb-10" aria-labelledby="projected-bracket">
       <div className="border-t-4 border-rule-strong pt-4 flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
@@ -71,10 +77,8 @@ export default function ProjectedBracket({
         </div>
       </div>
       <p className="font-data text-xs text-ink-faint mt-3 mb-5 max-w-[760px]">
-        Every starter projected for NFL Weeks 15–17 from his season average,
-        his current role, and what each opponent allows to his position. Team
-        score, then the chance to win that game. Later rounds assume the
-        favorite advanced.{" "}
+        {bracket.note ??
+          "Every starter projected for NFL Weeks 15–17 from his season average, his current role, and what each opponent allows to his position. Team score, then the chance to win that game. Later rounds assume the favorite advanced."}{" "}
         <Link href="/methodology#bracket" className="underline hover:text-accent">
           How it works
         </Link>
@@ -92,8 +96,23 @@ export default function ProjectedBracket({
                   key={`${g.a.teamId}-${g.b.teamId}`}
                   className="border-2 border-rule-strong bg-surface divide-y-2 divide-rule"
                 >
-                  <Row side={g.a} picked={g.pick === g.a.teamId} name={nameOf(g.a.teamId)} />
-                  <Row side={g.b} picked={g.pick === g.b.teamId} name={nameOf(g.b.teamId)} />
+                  {[g.a, g.b].map((side, i) => (
+                    <Row
+                      key={side.teamId}
+                      side={side}
+                      picked={(g.result?.winner ?? g.pick) === side.teamId}
+                      name={nameOf(side.teamId)}
+                      score={g.result && (i === 0 ? g.result.aScore : g.result.bScore)}
+                    />
+                  ))}
+                  {g.result && (
+                    <PickGrade
+                      right={g.pick === g.result.winner}
+                      text={`${nameOf(g.pick)}, ${Math.round(
+                        g.pick === g.a.teamId ? g.a.winProb : g.b.winProb,
+                      )}%`}
+                    />
+                  )}
                 </div>
               ))}
             </div>
@@ -106,7 +125,9 @@ export default function ProjectedBracket({
           <thead>
             <tr className="eyebrow text-ink-faint text-left border-b-2 border-rule-strong">
               <th className="py-1.5 pr-3 font-normal">Chance to</th>
-              <th className="py-1.5 px-3 font-normal text-right">Win Round 1</th>
+              {!roundOneDone && (
+                <th className="py-1.5 px-3 font-normal text-right">Win Round 1</th>
+              )}
               <th className="py-1.5 px-3 font-normal text-right">Reach final</th>
               <th className="py-1.5 pl-3 font-normal text-right">Win title</th>
             </tr>
@@ -117,7 +138,9 @@ export default function ProjectedBracket({
                 <td className="py-1.5 pr-3 font-condensed font-semibold uppercase tracking-wide">
                   {nameOf(teamId)}
                 </td>
-                <td className="py-1.5 px-3 text-right">{a.semis.toFixed(1)}%</td>
+                {!roundOneDone && (
+                  <td className="py-1.5 px-3 text-right">{a.semis.toFixed(1)}%</td>
+                )}
                 <td className="py-1.5 px-3 text-right">{a.final.toFixed(1)}%</td>
                 <td className="py-1.5 pl-3 text-right font-semibold">{a.title.toFixed(1)}%</td>
               </tr>

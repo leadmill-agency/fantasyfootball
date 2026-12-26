@@ -2,6 +2,7 @@
 
 import { useRouter, usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
+import { weekTab } from "@/lib/format";
 
 export default function WeekSelector({
   weeks,
@@ -29,7 +30,7 @@ export default function WeekSelector({
     >
       {weeks.map((w) => {
         const active = String(w) === String(selected);
-        const label = w === "preseason" ? "Preseason" : `W${w}`;
+        const label = weekTab(w);
         return (
           <button
             key={String(w)}

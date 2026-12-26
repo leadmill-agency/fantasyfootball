@@ -29,9 +29,21 @@ BANNED = [
 failures = []
 
 ed = json.load(open(f"{ROOT}/scripts/editorial-week-{week}.json"))
+# Playoff weeks (15+): the long write-ups live in the playoff column, so team
+# entries are only a headline and a two-line verdict, by design.
 texts = [("deck", ed["deck"])] + [
-    (f"{tid}.{k}", v[k]) for tid, v in ed["teams"].items() for k in ("headline", "verdict", "analysis")
+    (f"{tid}.{k}", v[k]) for tid, v in ed["teams"].items() for k in ("headline", "verdict", "analysis") if k in v
 ]
+if week >= 15:
+    col = ed["column"]
+    texts += [("column.headline", col["headline"]), ("column.closing", col["closing"]["body"])]
+    texts += [(f"column.{g['title']}", g["body"]) for g in col["games"] + col["preview"]]
+    texts += [(f"column.out.{o['teamId']}", o["line"]) for o in col["out"]]
+    for where, text in texts:
+        if where.startswith("column.") and "\n\n" in text and "**" not in text:
+            failures.append(f"format: no bold section labels in {where}")
+    if len(ed["teams"]) != 12:
+        failures.append("board: expected twelve teams")
 for where, text in texts:
     for phrase in BANNED:
         if re.search(rf"\b{re.escape(phrase)}\b", text, re.IGNORECASE):
@@ -54,7 +66,7 @@ if abs(playoff - 800) > 0.5:
     failures.append(f"odds: playoff odds sum to {playoff}")
 
 rec, pf = {}, {}
-for wk in range(1, week + 1):
+for wk in range(1, min(week, 14) + 1):  # playoff scores live in data/playoffs/
     for m in json.load(open(f"{ROOT}/data/results/week-{wk}.json"))["matchups"]:
         for tid, mine, theirs in ((m["homeTeamId"], m["homeScore"], m["awayScore"]),
                                   (m["awayTeamId"], m["awayScore"], m["homeScore"])):
@@ -62,7 +74,7 @@ for wk in range(1, week + 1):
             rec[tid] = (w + (mine > theirs), l + (mine < theirs))
             pf[tid] = round(pf.get(tid, 0) + mine, 2)
 
-print(f"Cumulative through Week {week} (match these to ESPN standings):")
+print(f"Regular season through Week {min(week, 14)} (match these to ESPN standings):")
 for tid in sorted(pf, key=pf.get, reverse=True):
     print(f"  {tid:<28} {rec[tid][0]}-{rec[tid][1]}  PF {pf[tid]}")
 

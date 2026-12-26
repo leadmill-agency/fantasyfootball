@@ -36,6 +36,12 @@ export default function MethodologyPage() {
           ceiling, and construction, before any games existed to score.
         </p>
         <p>
+          During the playoffs, teams still alive for the title rank ahead of
+          teams that have been knocked out, whatever their records were. The
+          records and points on the board stay frozen at the end of the
+          regular season.
+        </p>
+        <p>
           The rankings are authored, not just computed. When the columnist
           disagrees with a mechanical ordering, the column says so and says
           why.
@@ -86,6 +92,19 @@ export default function MethodologyPage() {
           average. Title odds are every possible bracket, weighted by those
           chances. The picture on the odds page shows the single most likely
           path, with the favorite advancing each round.
+        </p>
+        <p>
+          After each round we run it again for the teams still alive: the
+          lineups they used, ESPN&apos;s latest projections, and season
+          averages that count the new game. It stops at the end of the
+          finished round, so nothing from a week in progress is in it. Old
+          picks stay on the page, graded.
+        </p>
+        <p>
+          The projected champion and the title favorite can be different
+          teams. The bracket advances the favorite in each game, even at 51%.
+          Title odds count every path, so a team with an easier semifinal can
+          have the better odds.
         </p>
         <p>
           What it can&apos;t see: lineup changes after Tuesday, a player ruled

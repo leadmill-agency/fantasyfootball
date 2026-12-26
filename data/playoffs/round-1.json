@@ -1,0 +1,51 @@
+{
+  "round": 1,
+  "name": "Round 1",
+  "nflWeek": 15,
+  "finalizedAt": "2026-12-25",
+  "source": "ESPN playoff bracket, Round 1 scoreboard and four box scores, captured 2026-12-25 8:15 PM CT",
+  "games": [
+    {
+      "bracket": "winners",
+      "aTeamId": "hnfnr-aint-busy",
+      "bTeamId": "team-noor",
+      "aScore": 113.48,
+      "bScore": 124.64
+    },
+    {
+      "bracket": "winners",
+      "aTeamId": "team-mbk",
+      "bTeamId": "gang-green",
+      "aScore": 113.74,
+      "bScore": 177.9
+    },
+    {
+      "bracket": "winners",
+      "aTeamId": "chief-sheikh",
+      "bTeamId": "bizzy",
+      "aScore": 110.1,
+      "bScore": 80.98
+    },
+    {
+      "bracket": "winners",
+      "aTeamId": "deddybaba",
+      "bTeamId": "rambam",
+      "aScore": 96.38,
+      "bScore": 77.6
+    },
+    {
+      "bracket": "consolation",
+      "aTeamId": "mustafas-magnificent-team",
+      "bTeamId": "ivaafay",
+      "aScore": 67.06,
+      "bScore": 105.54
+    },
+    {
+      "bracket": "consolation",
+      "aTeamId": "bazan",
+      "bTeamId": "i-eat-ass",
+      "aScore": 101.36,
+      "bScore": 114.58
+    }
+  ]
+}

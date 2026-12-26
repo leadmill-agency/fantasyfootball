@@ -10,7 +10,7 @@ import {
   getTeamSchedule,
   getTeamSnapshot,
 } from "@/lib/data";
-import { formatRecord, weekLabel } from "@/lib/format";
+import { formatRecord, isPlayoffWeek, weekLabel } from "@/lib/format";
 import Movement from "@/components/rankings/Movement";
 import ManagerPortrait from "@/components/teams/ManagerPortrait";
 import RichText from "@/components/RichText";
@@ -117,7 +117,11 @@ export default async function TeamPage({
           <Stat label="Points for" value={String(snap.pointsFor)} />
         )}
         <Stat label="Power score" value={String(snap.powerScore)} />
-        <Stat label="Playoff odds" value={`${snap.playoffOdds}%`} />
+        {isPlayoffWeek(latest) ? (
+          <Stat label="Title run" value={snap.titleOdds > 0 ? "Alive" : "Over"} />
+        ) : (
+          <Stat label="Playoff odds" value={`${snap.playoffOdds}%`} />
+        )}
         {grade && <Stat label="Draft score" value={String(grade.score)} />}
       </div>
 
@@ -133,12 +137,20 @@ export default async function TeamPage({
                 {snapshot.headline}
               </h3>
               <div className="prose-editorial text-[16px] max-w-[680px]">
-                {snapshot.analysis.split("\n\n").map((p, i) => (
+                {(snapshot.analysis || snapshot.verdict).split("\n\n").map((p, i) => (
                   <p key={i}>
                     <RichText text={p} />
                   </p>
                 ))}
               </div>
+              {!snapshot.analysis && (
+                <Link
+                  href={`/?week=${week}`}
+                  className="eyebrow text-accent mt-4 inline-block hover:underline underline-offset-4"
+                >
+                  Read the playoff column →
+                </Link>
+              )}
             </article>
           ))}
 
@@ -164,6 +176,9 @@ export default async function TeamPage({
           <h2 className="eyebrow text-ink-soft border-b border-rule pb-2 mb-4">
             Current Roster
           </h2>
+          {snap.roster && snap.rosterNote && (
+            <p className="font-data text-xs text-ink-soft mb-4">{snap.rosterNote}</p>
+          )}
           {!snap.roster && (
             <p className="font-data text-sm text-ink-soft mb-6">
               {snap.rosterNote ??
